@@ -1,0 +1,69 @@
+# DataExtensions.RetrieveRow Method (OleDbCommand, String, Object[])
+ 
+
+Executes the SQL statement using <a href="http://msdn2.microsoft.com/en-us/library/h37f2yxh" target="_blank">OleDbCommand</a>, and returns the first <a href="http://msdn2.microsoft.com/en-us/library/7f2d84ta" target="_blank">DataRow</a> in the result set.
+
+**Namespace:**&nbsp;<a href="N_GSF_Data">GSF.Data</a><br />**Assembly:**&nbsp;GSF.Core (in GSF.Core.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static <a href="http://msdn2.microsoft.com/en-us/library/7f2d84ta" target="_blank">DataRow</a> RetrieveRow(
+	this <a href="http://msdn2.microsoft.com/en-us/library/h37f2yxh" target="_blank">OleDbCommand</a> command,
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> sql,
+	params <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>[] parameters
+)
+```
+
+**VB**<br />
+``` VB
+<<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>>
+Public Shared Function RetrieveRow ( 
+	command As <a href="http://msdn2.microsoft.com/en-us/library/h37f2yxh" target="_blank">OleDbCommand</a>,
+	sql As <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>,
+	ParamArray parameters As <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>()
+) As <a href="http://msdn2.microsoft.com/en-us/library/7f2d84ta" target="_blank">DataRow</a>
+```
+
+**C++**<br />
+``` C++
+public:
+[<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>]
+static <a href="http://msdn2.microsoft.com/en-us/library/7f2d84ta" target="_blank">DataRow</a>^ RetrieveRow(
+	<a href="http://msdn2.microsoft.com/en-us/library/h37f2yxh" target="_blank">OleDbCommand</a>^ command, 
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>^ sql, 
+	... array<<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>^>^ parameters
+)
+```
+
+**F#**<br />
+``` F#
+[<<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>>]
+static member RetrieveRow : 
+        command : <a href="http://msdn2.microsoft.com/en-us/library/h37f2yxh" target="_blank">OleDbCommand</a> * 
+        sql : <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> * 
+        parameters : <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>[] -> <a href="http://msdn2.microsoft.com/en-us/library/7f2d84ta" target="_blank">DataRow</a> 
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+GSF.Data.DataExtensions.RetrieveRow = function(command, sql, ... parameters);
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>command</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/h37f2yxh" target="_blank">System.Data.OleDb.OleDbCommand</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/h37f2yxh" target="_blank">OleDbCommand</a> to use for executing the SQL statement.</dd><dt>sql</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The SQL statement to be executed.</dd><dt>parameters</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a>[]<br />The parameter values to be used to fill in <a href="http://msdn2.microsoft.com/en-us/library/28s0y1ca" target="_blank">IDbDataParameter</a> parameters identified by '@' prefix in *sql* expression -or- the parameter values to be passed into stored procedure being executed.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/7f2d84ta" target="_blank">DataRow</a><br />The first <a href="http://msdn2.microsoft.com/en-us/library/7f2d84ta" target="_blank">DataRow</a> in the result set.
+
+#### Usage Note
+In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/h37f2yxh" target="_blank">OleDbCommand</a>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Data_DataExtensions">DataExtensions Class</a><br /><a href="Overload_GSF_Data_DataExtensions_RetrieveRow">RetrieveRow Overload</a><br /><a href="N_GSF_Data">GSF.Data Namespace</a><br />

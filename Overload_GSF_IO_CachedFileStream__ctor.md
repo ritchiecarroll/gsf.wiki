@@ -1,0 +1,21 @@
+# CachedFileStream Constructor 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_IO_CachedFileStream__ctor">CachedFileStream(String, FileMode)</a></td><td>
+Initializes a new instance of the <a href="http://msdn2.microsoft.com/en-us/library/y0bs3w9t" target="_blank">FileStream</a> class with the specified path, creation mode, read/write and sharing permission, the access other FileStreams can have to the same file, the buffer size, and additional file options.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_IO_CachedFileStream__ctor_1">CachedFileStream(String, FileMode, FileAccess)</a></td><td>
+Initializes a new instance of the <a href="http://msdn2.microsoft.com/en-us/library/y0bs3w9t" target="_blank">FileStream</a> class with the specified path, creation mode, read/write and sharing permission, the access other FileStreams can have to the same file, the buffer size, and additional file options.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_IO_CachedFileStream__ctor_2">CachedFileStream(String, FileMode, FileAccess, FileShare)</a></td><td>
+Initializes a new instance of the <a href="http://msdn2.microsoft.com/en-us/library/y0bs3w9t" target="_blank">FileStream</a> class with the specified path, creation mode, read/write and sharing permission, the access other FileStreams can have to the same file, the buffer size, and additional file options.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_IO_CachedFileStream__ctor_3">CachedFileStream(String, FileMode, FileAccess, FileShare, Int32)</a></td><td>
+Initializes a new instance of the <a href="http://msdn2.microsoft.com/en-us/library/y0bs3w9t" target="_blank">FileStream</a> class with the specified path, creation mode, read/write and sharing permission, the access other FileStreams can have to the same file, the buffer size, and additional file options.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_IO_CachedFileStream__ctor_4">CachedFileStream(String, FileMode, FileAccess, FileShare, Int32, Boolean)</a></td><td>
+Initializes a new instance of the <a href="http://msdn2.microsoft.com/en-us/library/y0bs3w9t" target="_blank">FileStream</a> class with the specified path, creation mode, read/write and sharing permission, the access other FileStreams can have to the same file, the buffer size, and additional file options.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_IO_CachedFileStream__ctor_5">CachedFileStream(String, FileMode, FileAccess, FileShare, Int32, FileOptions)</a></td><td>
+Initializes a new instance of the <a href="http://msdn2.microsoft.com/en-us/library/y0bs3w9t" target="_blank">FileStream</a> class with the specified path, creation mode, read/write and sharing permission, the access other FileStreams can have to the same file, the buffer size, and additional file options.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_IO_CachedFileStream__ctor_6">CachedFileStream(String, FileMode, FileSystemRights, FileShare, Int32, FileOptions)</a></td><td>
+Initializes a new instance of the <a href="http://msdn2.microsoft.com/en-us/library/y0bs3w9t" target="_blank">FileStream</a> class with the specified path, creation mode, access rights and sharing permission, the buffer size, and additional file options.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_IO_CachedFileStream__ctor_7">CachedFileStream(String, FileMode, FileSystemRights, FileShare, Int32, FileOptions, FileSecurity)</a></td><td>
+Initializes a new instance of the <a href="http://msdn2.microsoft.com/en-us/library/y0bs3w9t" target="_blank">FileStream</a> class with the specified path, creation mode, access rights and sharing permission, the buffer size, additional file options, access control and audit security.</td></tr></table>&nbsp;
+<a href="#cachedfilestream-constructor">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_IO_CachedFileStream">CachedFileStream Class</a><br /><a href="N_GSF_IO">GSF.IO Namespace</a><br />

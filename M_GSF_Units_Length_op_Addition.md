@@ -1,0 +1,58 @@
+# Length.Addition Operator 
+ 
+
+Returns computed sum of values.
+
+**Namespace:**&nbsp;<a href="N_GSF_Units">GSF.Units</a><br />**Assembly:**&nbsp;GSF.Core (in GSF.Core.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static <a href="T_GSF_Units_Length">Length</a> operator +(
+	<a href="T_GSF_Units_Length">Length</a> value1,
+	<a href="T_GSF_Units_Length">Length</a> value2
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Operator + ( 
+	value1 As <a href="T_GSF_Units_Length">Length</a>,
+	value2 As <a href="T_GSF_Units_Length">Length</a>
+) As <a href="T_GSF_Units_Length">Length</a>
+```
+
+**C++**<br />
+``` C++
+public:
+static <a href="T_GSF_Units_Length">Length</a> operator +(
+	<a href="T_GSF_Units_Length">Length</a> value1, 
+	<a href="T_GSF_Units_Length">Length</a> value2
+)
+```
+
+**F#**<br />
+``` F#
+static let inline (+)
+        value1 : <a href="T_GSF_Units_Length">Length</a> * 
+        value2 : <a href="T_GSF_Units_Length">Length</a>  : <a href="T_GSF_Units_Length">Length</a>
+```
+
+**JavaScript**<br />
+``` JavaScript
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>value1</dt><dd>Type: <a href="T_GSF_Units_Length">GSF.Units.Length</a><br />A <a href="T_GSF_Units_Length">Length</a> object left hand operand.</dd><dt>value2</dt><dd>Type: <a href="T_GSF_Units_Length">GSF.Units.Length</a><br />A <a href="T_GSF_Units_Length">Length</a> object right hand operand.</dd></dl>
+
+#### Return Value
+Type: <a href="T_GSF_Units_Length">Length</a><br />A <a href="T_GSF_Units_Length">Length</a> object as the result.
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Units_Length">Length Structure</a><br /><a href="N_GSF_Units">GSF.Units Namespace</a><br />

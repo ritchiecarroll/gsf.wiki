@@ -1,0 +1,19 @@
+# FrameParser Fields
+ 
+
+The <a href="T_GSF_PhasorProtocols_IEEEC37_118_FrameParser">FrameParser</a> type exposes the following members.
+
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_GSF_Parsing_BinaryImageParserBase_StreamInitialized">StreamInitialized</a></td><td>
+Tracks if data stream has been initialized.
+ (Inherited from <a href="T_GSF_Parsing_BinaryImageParserBase">BinaryImageParserBase</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_GSF_Parsing_BinaryImageParserBase_UnparsedBuffer">UnparsedBuffer</a></td><td>
+Remaining unparsed buffer from last parsing execution, if any.
+ (Inherited from <a href="T_GSF_Parsing_BinaryImageParserBase">BinaryImageParserBase</a>.)</td></tr></table>&nbsp;
+<a href="#frameparser-fields">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_PhasorProtocols_IEEEC37_118_FrameParser">FrameParser Class</a><br /><a href="N_GSF_PhasorProtocols_IEEEC37_118">GSF.PhasorProtocols.IEEEC37_118 Namespace</a><br />

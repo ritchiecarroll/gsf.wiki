@@ -1,0 +1,53 @@
+# ReplicationProviderBase.OnReplicationException Method 
+ 
+
+Raises the <a href="E_GSF_Historian_Replication_ReplicationProviderBase_ReplicationException">ReplicationException</a> event.
+
+**Namespace:**&nbsp;<a href="N_GSF_Historian_Replication">GSF.Historian.Replication</a><br />**Assembly:**&nbsp;GSF.Historian (in GSF.Historian.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected virtual void OnReplicationException(
+	<a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">Exception</a> ex
+)
+```
+
+**VB**<br />
+``` VB
+Protected Overridable Sub OnReplicationException ( 
+	ex As <a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">Exception</a>
+)
+```
+
+**C++**<br />
+``` C++
+protected:
+virtual void OnReplicationException(
+	<a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">Exception</a>^ ex
+)
+```
+
+**F#**<br />
+``` F#
+abstract OnReplicationException : 
+        ex : <a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">Exception</a> -> unit 
+override OnReplicationException : 
+        ex : <a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">Exception</a> -> unit 
+```
+
+**JavaScript**<br />
+``` JavaScript
+function OnReplicationException(ex);
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>ex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">System.Exception</a><br /><a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">Exception</a> to send to <a href="E_GSF_Historian_Replication_ReplicationProviderBase_ReplicationException">ReplicationException</a> event.</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Historian_Replication_ReplicationProviderBase">ReplicationProviderBase Class</a><br /><a href="N_GSF_Historian_Replication">GSF.Historian.Replication Namespace</a><br />

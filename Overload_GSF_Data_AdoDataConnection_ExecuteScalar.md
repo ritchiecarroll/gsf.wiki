@@ -1,0 +1,23 @@
+# AdoDataConnection.ExecuteScalar Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Data_AdoDataConnection_ExecuteScalar__1_1">ExecuteScalar(T)(String, Object[])</a></td><td>
+Executes the SQL statement using <a href="P_GSF_Data_AdoDataConnection_Connection">Connection</a>, and returns the value in the first column of the first row in the result set as type *T*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Data_AdoDataConnection_ExecuteScalar_1">ExecuteScalar(String, Object[])</a></td><td>
+Executes the SQL statement using <a href="P_GSF_Data_AdoDataConnection_Connection">Connection</a>, and returns the value in the first column of the first row in the result set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Data_AdoDataConnection_ExecuteScalar__1">ExecuteScalar(T)(Int32, String, Object[])</a></td><td>
+Executes the SQL statement using <a href="P_GSF_Data_AdoDataConnection_Connection">Connection</a>, and returns the value in the first column of the first row in the result set as type *T*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Data_AdoDataConnection_ExecuteScalar">ExecuteScalar(Int32, String, Object[])</a></td><td>
+Executes the SQL statement using <a href="P_GSF_Data_AdoDataConnection_Connection">Connection</a>, and returns the value in the first column of the first row in the result set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Data_AdoDataConnection_ExecuteScalar_5">ExecuteScalar(Type, String, Object[])</a></td><td>
+Executes the SQL statement using <a href="P_GSF_Data_AdoDataConnection_Connection">Connection</a>, and returns the value in the first column of the first row in the result set as type *returnType*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Data_AdoDataConnection_ExecuteScalar__1_3">ExecuteScalar(T)(T, String, Object[])</a></td><td>
+Executes the SQL statement using <a href="P_GSF_Data_AdoDataConnection_Connection">Connection</a>, and returns the value in the first column of the first row in the result set as type *T*, substituting *defaultValue* if <a href="http://msdn2.microsoft.com/en-us/library/3e77ezy5" target="_blank">Value</a> is retrieved.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Data_AdoDataConnection_ExecuteScalar_2">ExecuteScalar(Type, Int32, String, Object[])</a></td><td>
+Executes the SQL statement using <a href="P_GSF_Data_AdoDataConnection_Connection">Connection</a>, and returns the value in the first column of the first row in the result set as type *returnType*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Data_AdoDataConnection_ExecuteScalar_4">ExecuteScalar(Type, Object, String, Object[])</a></td><td>
+Executes the SQL statement using <a href="P_GSF_Data_AdoDataConnection_Connection">Connection</a>, and returns the value in the first column of the first row in the result set as type *returnType*, substituting *defaultValue* if <a href="http://msdn2.microsoft.com/en-us/library/3e77ezy5" target="_blank">Value</a> is retrieved.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Data_AdoDataConnection_ExecuteScalar__1_2">ExecuteScalar(T)(T, Int32, String, Object[])</a></td><td>
+Executes the SQL statement using <a href="P_GSF_Data_AdoDataConnection_Connection">Connection</a>, and returns the value in the first column of the first row in the result set as type *T*, substituting *defaultValue* if <a href="http://msdn2.microsoft.com/en-us/library/3e77ezy5" target="_blank">Value</a> is retrieved.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Data_AdoDataConnection_ExecuteScalar_3">ExecuteScalar(Type, Object, Int32, String, Object[])</a></td><td>
+Executes the SQL statement using <a href="P_GSF_Data_AdoDataConnection_Connection">Connection</a>, and returns the value in the first column of the first row in the result set as type *returnType*, substituting *defaultValue* if <a href="http://msdn2.microsoft.com/en-us/library/3e77ezy5" target="_blank">Value</a> is retrieved.</td></tr></table>&nbsp;
+<a href="#adodataconnection.executescalar-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Data_AdoDataConnection">AdoDataConnection Class</a><br /><a href="N_GSF_Data">GSF.Data Namespace</a><br />

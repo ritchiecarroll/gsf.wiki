@@ -1,0 +1,27 @@
+# GSF.PQDIF.Physical Namespace
+ 
+
+\[Missing <summary> documentation for "N:GSF.PQDIF.Physical"\]
+
+
+## Classes
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PQDIF_Physical_CollectionElement">CollectionElement</a></td><td>
+Represents an <a href="T_GSF_PQDIF_Physical_Element">Element</a> which is a collection of other elements. Collection elements are part of the physical structure of a PQDIF file. They exist within the body of a <a href="T_GSF_PQDIF_Physical_Record">Record</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PQDIF_Physical_Element">Element</a></td><td>
+Base class for elements. Elements are part of the physical structure of a PQDIF file. They exist within the body of a <a href="T_GSF_PQDIF_Physical_Record">Record</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PQDIF_Physical_ErrorElement">ErrorElement</a></td><td>
+Represents an <a href="T_GSF_PQDIF_Physical_Element">Element</a> that the parser ran into an exception while trying to parse.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PQDIF_Physical_PhysicalParser">PhysicalParser</a></td><td>
+Represents a parser which parses the physical structure of a PQDIF file.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PQDIF_Physical_PhysicalTypeExtensions">PhysicalTypeExtensions</a></td><td>
+Defines extension methods for <a href="T_GSF_PQDIF_Physical_PhysicalType">PhysicalType</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PQDIF_Physical_PhysicalWriter">PhysicalWriter</a></td><td>
+Represents a writer used to write the physical structure of a PQDIF file to a byte stream.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PQDIF_Physical_Record">Record</a></td><td>
+Represents a record in a PQDIF file. This class exposes the physical structure of the record.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PQDIF_Physical_RecordBody">RecordBody</a></td><td>
+The body of a PQDIF <a href="T_GSF_PQDIF_Physical_Record">Record</a>. The body is part of the physical structure of a PQDIF file. It laid out as a hierarchy of <a href="T_GSF_PQDIF_Physical_Element">Element</a>s, starting with a <a href="T_GSF_PQDIF_Physical_CollectionElement">CollectionElement</a> that contains other elements.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PQDIF_Physical_RecordHeader">RecordHeader</a></td><td>
+The header of a PQDIF <a href="T_GSF_PQDIF_Physical_Record">Record</a>. The header is part of the physical structure of a PQDIF file, and contains information on how to parse the <a href="T_GSF_PQDIF_Physical_RecordBody">RecordBody</a> as well as how to find the next record.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PQDIF_Physical_ScalarElement">ScalarElement</a></td><td>
+Represents an <a href="T_GSF_PQDIF_Physical_Element">Element</a> which is a single value in a PQDIF file. Scalar elements are part of the physical structure of a PQDIF file. They exist within the body of a <a href="T_GSF_PQDIF_Physical_Record">Record</a> (contained by a <a href="T_GSF_PQDIF_Physical_CollectionElement">CollectionElement</a>).</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PQDIF_Physical_VectorElement">VectorElement</a></td><td>
+Represents an <a href="T_GSF_PQDIF_Physical_Element">Element</a> which is a collection of values in a PQDIF file. Vector elements are part of the physical structure of a PQDIF file. They exist within the body of a <a href="T_GSF_PQDIF_Physical_Record">Record</a> (contained by a <a href="T_GSF_PQDIF_Physical_CollectionElement">CollectionElement</a>).</td></tr></table>
+
+## Enumerations
+&nbsp;<table><tr><th></th><th>Enumeration</th><th>Description</th></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PQDIF_Physical_CompressionAlgorithm">CompressionAlgorithm</a></td><td>
+Enumeration which defines the algorithms used to compress PQDIF files.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PQDIF_Physical_CompressionStyle">CompressionStyle</a></td><td>
+Enumeration which defines the types of compression used in PQDIF files.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PQDIF_Physical_ElementType">ElementType</a></td><td>
+Enumeration that defines the types of elements found in the body of a record.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PQDIF_Physical_PhysicalType">PhysicalType</a></td><td>
+Enumeration that defines the types of values stored in <a href="T_GSF_PQDIF_Physical_ScalarElement">ScalarElement</a>s and <a href="T_GSF_PQDIF_Physical_VectorElement">VectorElement</a>s.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PQDIF_Physical_RecordType">RecordType</a></td><td>
+Enumeration that defines type of record as per header definition.</td></tr></table>&nbsp;

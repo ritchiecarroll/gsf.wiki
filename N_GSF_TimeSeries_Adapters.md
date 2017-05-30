@@ -1,0 +1,38 @@
+# GSF.TimeSeries.Adapters Namespace
+ 
+
+Contains classes that define an adapter interface layer used to route measurements through a cycle of input, sorted actions and queued output.
+
+
+## Classes
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_ActionAdapterBase">ActionAdapterBase</a></td><td>
+Represents the base class for action adapters.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_ActionAdapterCollection">ActionAdapterCollection</a></td><td>
+Represents a collection of <a href="T_GSF_TimeSeries_Adapters_IActionAdapter">IActionAdapter</a> implementations.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_AdapterBase">AdapterBase</a></td><td>
+Represents the base class for any adapter.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_AdapterCollectionBase_1">AdapterCollectionBase(T)</a></td><td>
+Represents a collection of <a href="T_GSF_TimeSeries_Adapters_IAdapter">IAdapter</a> implementations.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_AdapterCommandAttribute">AdapterCommandAttribute</a></td><td>
+Represents an attribute that allows a method in an <a href="T_GSF_TimeSeries_Adapters_IAdapter">IAdapter</a> class to be exposed as an invokable command.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_AllAdaptersCollection">AllAdaptersCollection</a></td><td>
+Represents a collection of all <a href="T_GSF_TimeSeries_Adapters_IAdapterCollection">IAdapterCollection</a> implementations (i.e., a collection of <a href="T_GSF_TimeSeries_Adapters_IAdapterCollection">IAdapterCollection</a>'s).</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_ConnectionStringParameterAttribute">ConnectionStringParameterAttribute</a></td><td>
+Marks a parameter as being a connection string parameter used to configure an <a href="T_GSF_TimeSeries_Adapters_IAdapter">IAdapter</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_CustomConfigurationEditorAttribute">CustomConfigurationEditorAttribute</a></td><td>
+Marks a parameter or class as having a custom configuration editor page used to configure that parameter or class.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_FacileActionAdapterBase">FacileActionAdapterBase</a></td><td>
+Represents the base class for simple, non-time-aligned, action adapters.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_IAdapterExtensions">IAdapterExtensions</a></td><td>
+Defines static extension functions for <a href="T_GSF_TimeSeries_Adapters_IAdapter">IAdapter</a> implementations.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_IaonSession">IaonSession</a></td><td>
+Represents a new Input, Action, Output interface session.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_InputAdapterBase">InputAdapterBase</a></td><td>
+Represents the base class for any incoming input adapter.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_InputAdapterCollection">InputAdapterCollection</a></td><td>
+Represents a collection of <a href="T_GSF_TimeSeries_Adapters_IInputAdapter">IInputAdapter</a> implementations.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_OutputAdapterBase">OutputAdapterBase</a></td><td>
+Represents the base class for any outgoing data stream.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_OutputAdapterCollection">OutputAdapterCollection</a></td><td>
+Represents a collection of <a href="T_GSF_TimeSeries_Adapters_IOutputAdapter">IOutputAdapter</a> implementations.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_RouteMappingDoubleBufferQueue">RouteMappingDoubleBufferQueue</a></td><td>
+The standard and default routing table that uses double buffer queues to route measurements.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_RouteMappingHighLatencyLowCpu">RouteMappingHighLatencyLowCpu</a></td><td>
+Represents an alternative routing table that has intentional delays to lower overall CPU utilization.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_RoutingPassthroughMethod">RoutingPassthroughMethod</a></td><td>
+A set of methods that can be called to route measurements to an adapter that implements <a href="T_GSF_TimeSeries_Adapters_IOptimizedRoutingConsumer">IOptimizedRoutingConsumer</a> Note, this method will be called within a synchronized context.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_RoutingTables">RoutingTables</a></td><td>
+Represents the routing tables for the Iaon adapters.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Adapters_RoutingTablesAdaptersList">RoutingTablesAdaptersList</a></td><td>
+Indicates how the <a href="T_GSF_TimeSeries_Adapters_RoutingTables">RoutingTables</a> have changed from one route calculation to another.</td></tr></table>
+
+## Interfaces
+&nbsp;<table><tr><th></th><th>Interface</th><th>Description</th></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_GSF_TimeSeries_Adapters_IActionAdapter">IActionAdapter</a></td><td>
+Represents the abstract interface for any action adapter.</td></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_GSF_TimeSeries_Adapters_IAdapter">IAdapter</a></td><td>
+Represents the abstract interface for any adapter.</td></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_GSF_TimeSeries_Adapters_IAdapterCollection">IAdapterCollection</a></td><td>
+Represents the abstract interface for a collection of adapters.</td></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_GSF_TimeSeries_Adapters_IInputAdapter">IInputAdapter</a></td><td>
+Represents the abstract interface for any incoming adapter.</td></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_GSF_TimeSeries_Adapters_IOptimizedRoutingConsumer">IOptimizedRoutingConsumer</a></td><td>
+Provides an alternative means of routing messages one at a time if an adapter is more efficient at receiving messages.</td></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_GSF_TimeSeries_Adapters_IOutputAdapter">IOutputAdapter</a></td><td>
+Represents that abstract interface for any outgoing adapter.</td></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_GSF_TimeSeries_Adapters_IRouteMappingTables">IRouteMappingTables</a></td><td>
+An interface to provide a custom implementation of the routing functionality of the <a href="T_GSF_TimeSeries_Adapters_RoutingTables">RoutingTables</a></td></tr></table>&nbsp;

@@ -1,0 +1,79 @@
+# CollectionExtensions.Minority(*T*) Method (IEnumerable(*T*), Boolean, IEqualityComparer(*T*))
+ 
+
+Returns the minority value in the collection, or default type value if no item represents the minority.
+
+**Namespace:**&nbsp;<a href="N_GSF_Collections">GSF.Collections</a><br />**Assembly:**&nbsp;GSF.Core (in GSF.Core.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static T Minority<T>(
+	this <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a><T> source,
+	<a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">bool</a> forwardSearch = true,
+	<a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">IEqualityComparer</a><T> comparer = null
+)
+
+```
+
+**VB**<br />
+``` VB
+<<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>>
+Public Shared Function Minority(Of T) ( 
+	source As <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a>(Of T),
+	Optional forwardSearch As <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a> = true,
+	Optional comparer As <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">IEqualityComparer</a>(Of T) = Nothing
+) As T
+```
+
+**C++**<br />
+``` C++
+public:
+[<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>]
+generic<typename T>
+static T Minority(
+	<a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a><T>^ source, 
+	<a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">bool</a> forwardSearch = true, 
+	<a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">IEqualityComparer</a><T>^ comparer = nullptr
+)
+```
+
+**F#**<br />
+``` F#
+[<<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>>]
+static member Minority : 
+        source : <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a><'T> * 
+        ?forwardSearch : <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">bool</a> * 
+        ?comparer : <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">IEqualityComparer</a><'T> 
+(* Defaults:
+        let _forwardSearch = defaultArg forwardSearch true
+        let _comparer = defaultArg comparer null
+*)
+-> 'T 
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>source</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">System.Collections.Generic.IEnumerable</a>(*T*)<br />An enumeration over which to find the minority element.</dd><dt>forwardSearch (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />`true` to search forward in *source*; otherwise `false` to search backwards.</dd><dt>comparer (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">System.Collections.Generic.IEqualityComparer</a>(*T*)<br />The <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">IEqualityComparer(T)</a> implementation to use when comparing keys, or `null` to use the default comparer for the type of the key.</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>T</dt><dd><a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a> of elements in the *source*.</dd></dl>
+
+#### Return Value
+Type: *T*<br />The minority value in the collection.
+
+#### Usage Note
+In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a>(*T*). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Collections_CollectionExtensions">CollectionExtensions Class</a><br /><a href="Overload_GSF_Collections_CollectionExtensions_Minority">Minority Overload</a><br /><a href="N_GSF_Collections">GSF.Collections Namespace</a><br />

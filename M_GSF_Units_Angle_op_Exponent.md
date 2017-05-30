@@ -1,0 +1,49 @@
+# Angle.Exponent Operator 
+ 
+
+Returns result of first value raised to power of second value.
+
+**Namespace:**&nbsp;<a href="N_GSF_Units">GSF.Units</a><br />**Assembly:**&nbsp;GSF.Core (in GSF.Core.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+
+```
+
+**VB**<br />
+``` VB
+Public Shared Operator ^ ( 
+	value1 As <a href="T_GSF_Units_Angle">Angle</a>,
+	value2 As <a href="T_GSF_Units_Angle">Angle</a>
+) As <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a>
+```
+
+**C++**<br />
+``` C++
+
+```
+
+**F#**<br />
+``` F#
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>value1</dt><dd>Type: <a href="T_GSF_Units_Angle">GSF.Units.Angle</a><br />An <a href="T_GSF_Units_Angle">Angle</a> as the left hand operand.</dd><dt>value2</dt><dd>Type: <a href="T_GSF_Units_Angle">GSF.Units.Angle</a><br />An <a href="T_GSF_Units_Angle">Angle</a> as the right hand operand.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a><br />A <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a> as the result.
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Units_Angle">Angle Structure</a><br /><a href="N_GSF_Units">GSF.Units Namespace</a><br />

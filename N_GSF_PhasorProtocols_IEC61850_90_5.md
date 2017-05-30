@@ -1,0 +1,42 @@
+# GSF.PhasorProtocols.IEC61850_90_5 Namespace
+ 
+
+Contains an implementation of the phasor classes used to parse or generate a stream of data in the IEC 61850-90-5-2005 standard format.
+
+
+## Classes
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_AnalogDefinition">AnalogDefinition</a></td><td>
+Represents the IEC 61850-90-5 implementation of an <a href="T_GSF_PhasorProtocols_IAnalogDefinition">IAnalogDefinition</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_AnalogValue">AnalogValue</a></td><td>
+Represents the IEC 61850-90-5 implementation of an <a href="T_GSF_PhasorProtocols_IAnalogValue">IAnalogValue</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_CommandFrame">CommandFrame</a></td><td>
+Represents the IEC 61850-90-5 implementation of a <a href="T_GSF_PhasorProtocols_ICommandFrame">ICommandFrame</a> that can be sent or received.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_Common">Common</a></td><td>
+Common IEC 61850-90-5 declarations and functions.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader">CommonFrameHeader</a></td><td>
+Represents the common header for all IEC 61850-90-5 frames of data.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_ConfigurationCell">ConfigurationCell</a></td><td>
+Represents the IEC 61850-90-5 implementation of a <a href="T_GSF_PhasorProtocols_IConfigurationCell">IConfigurationCell</a> that can be sent or received.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_ConfigurationCellCollection">ConfigurationCellCollection</a></td><td>
+Represents a IEC 61850-90-5 implementation of a collection of <a href="T_GSF_PhasorProtocols_IConfigurationCell">IConfigurationCell</a> objects.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_ConfigurationFrame">ConfigurationFrame</a></td><td>
+Represents the IEC 61850-90-5 implementation of a <a href="T_GSF_PhasorProtocols_IConfigurationFrame">IConfigurationFrame</a> that can be sent or received.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_ConnectionParameters">ConnectionParameters</a></td><td>
+Represents the extra connection parameters available for a connection to an IEC 61850-90-5 stream.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_DataCell">DataCell</a></td><td>
+Represents the IEC 61850-90-5 implementation of a <a href="T_GSF_PhasorProtocols_IDataCell">IDataCell</a> that can be sent or received.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_DataCellCollection">DataCellCollection</a></td><td>
+Represents a IEC 61850-90-5 implementation of a collection of <a href="T_GSF_PhasorProtocols_IDataCell">IDataCell</a> objects.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_DataFrame">DataFrame</a></td><td>
+Represents the IEC 61850-90-5 implementation of a <a href="T_GSF_PhasorProtocols_IDataFrame">IDataFrame</a> that can be sent or received.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_DigitalDefinition">DigitalDefinition</a></td><td>
+Represents the IEC 61850-90-5 implementation of a <a href="T_GSF_PhasorProtocols_IDigitalDefinition">IDigitalDefinition</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_DigitalValue">DigitalValue</a></td><td>
+Represents the IEC 61850-90-5 implementation of a <a href="T_GSF_PhasorProtocols_IDigitalValue">IDigitalValue</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_FrameParser">FrameParser</a></td><td>
+Represents a frame parser for an IEC 61850-90-5 binary data stream and returns parsed data via events.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_FrequencyDefinition">FrequencyDefinition</a></td><td>
+Represents the IEC 61850-90-5 implementation of a <a href="T_GSF_PhasorProtocols_IFrequencyDefinition">IFrequencyDefinition</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_FrequencyValue">FrequencyValue</a></td><td>
+Represents the IEC 61850-90-5 implementation of a <a href="T_GSF_PhasorProtocols_IFrequencyValue">IFrequencyValue</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_PhasorDefinition">PhasorDefinition</a></td><td>
+Represents the IEC 61850-90-5 implementation of a <a href="T_GSF_PhasorProtocols_IPhasorDefinition">IPhasorDefinition</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_PhasorValue">PhasorValue</a></td><td>
+Represents the IEC 61850-90-5 implementation of a <a href="T_GSF_PhasorProtocols_IPhasorValue">IPhasorValue</a>.</td></tr></table>
+
+## Enumerations
+&nbsp;<table><tr><th></th><th>Enumeration</th><th>Description</th></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_DraftRevision">DraftRevision</a></td><td>
+Protocol draft revision numbers enumeration.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_FormatFlags">FormatFlags</a></td><td>
+Data format flags enumeration.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_FrameType">FrameType</a></td><td>
+IEC 61850-90-5 frame types enumeration.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_SampledValueTag">SampledValueTag</a></td><td>
+Sampled value tags.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_SecurityAlgorithm">SecurityAlgorithm</a></td><td>
+IEC 61850-90-5 security algorithm.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_SessionType">SessionType</a></td><td>
+IEC 61850-90-5 session types.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_SignatureAlgorithm">SignatureAlgorithm</a></td><td>
+IEC 61850-90-5 signature algorithm.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_StatusFlags">StatusFlags</a></td><td>
+Status flags enumeration.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_TimeQualityFlags">TimeQualityFlags</a></td><td>
+Time quality flags enumeration.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_TimeQualityIndicatorCode">TimeQualityIndicatorCode</a></td><td>
+Time quality indicator code enumeration.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_TriggerReason">TriggerReason</a></td><td>
+Trigger reason enumeration.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_PhasorProtocols_IEC61850_90_5_UnlockedTime">UnlockedTime</a></td><td>
+Unlocked time enumeration.</td></tr></table>&nbsp;

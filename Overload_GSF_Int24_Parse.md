@@ -1,0 +1,17 @@
+# Int24.Parse Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Int24_Parse">Parse(String)</a></td><td>
+Converts the string representation of a number to its 24-bit signed integer equivalent.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Int24_Parse_1">Parse(String, NumberStyles)</a></td><td>
+Converts the string representation of a number in a specified style to its 24-bit signed integer equivalent.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Int24_Parse_3">Parse(String, IFormatProvider)</a></td><td>
+Converts the string representation of a number in a specified culture-specific format to its 24-bit signed integer equivalent.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Int24_Parse_2">Parse(String, NumberStyles, IFormatProvider)</a></td><td>
+Converts the string representation of a number in a specified style and culture-specific format to its 24-bit signed integer equivalent.</td></tr></table>&nbsp;
+<a href="#int24.parse-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Int24">Int24 Structure</a><br /><a href="N_GSF">GSF Namespace</a><br />

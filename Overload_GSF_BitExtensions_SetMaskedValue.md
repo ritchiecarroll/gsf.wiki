@@ -1,0 +1,33 @@
+# BitExtensions.SetMaskedValue Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_4">SetMaskedValue(Byte, Bits, Byte)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_5">SetMaskedValue(Byte, Byte, Byte)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_6">SetMaskedValue(Int16, Bits, Int16)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_7">SetMaskedValue(Int16, Int16, Int16)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_8">SetMaskedValue(Int32, Bits, Int32)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_9">SetMaskedValue(Int32, Int32, Int32)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_10">SetMaskedValue(Int64, Bits, Int64)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_11">SetMaskedValue(Int64, Int64, Int64)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_12">SetMaskedValue(SByte, Bits, SByte)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_13">SetMaskedValue(SByte, SByte, SByte)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_14">SetMaskedValue(UInt16, Bits, UInt16)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_15">SetMaskedValue(UInt16, UInt16, UInt16)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_16">SetMaskedValue(UInt32, Bits, UInt32)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_17">SetMaskedValue(UInt32, UInt32, UInt32)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_18">SetMaskedValue(UInt64, Bits, UInt64)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_19">SetMaskedValue(UInt64, UInt64, UInt64)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue">SetMaskedValue(Int24, Bits, Int24)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_1">SetMaskedValue(Int24, Int24, Int24)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_2">SetMaskedValue(UInt24, Bits, UInt24)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_SetMaskedValue_3">SetMaskedValue(UInt24, UInt24, UInt24)</a></td><td>
+Returns value after setting a new *value* for the bits specified by the *bitmask*.</td></tr></table>&nbsp;
+<a href="#bitextensions.setmaskedvalue-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_BitExtensions">BitExtensions Class</a><br /><a href="N_GSF">GSF Namespace</a><br />

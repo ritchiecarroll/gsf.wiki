@@ -1,0 +1,44 @@
+# SWING_RSLTS.s_offset Field
+ 
+
+\[Missing <summary> documentation for "F:GSF.EMAX.SWING_RSLTS.s_offset"\]
+
+**Namespace:**&nbsp;<a href="N_GSF_EMAX">GSF.EMAX</a><br />**Assembly:**&nbsp;GSF.EMAX (in GSF.EMAX.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public <a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">short</a> s_offset
+```
+
+**VB**<br />
+``` VB
+Public s_offset As <a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">Short</a>
+```
+
+**C++**<br />
+``` C++
+public:
+<a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">short</a> s_offset
+```
+
+**F#**<br />
+``` F#
+val mutable s_offset: <a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">int16</a>
+```
+
+**JavaScript**<br />
+``` JavaScript
+var s_offset
+```
+
+
+#### Field Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">Int16</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_EMAX_SWING_RSLTS">SWING_RSLTS Structure</a><br /><a href="N_GSF_EMAX">GSF.EMAX Namespace</a><br />

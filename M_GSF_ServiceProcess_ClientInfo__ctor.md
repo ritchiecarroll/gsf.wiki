@@ -1,0 +1,41 @@
+# ClientInfo Constructor 
+ 
+
+Initializes a new instance of the <a href="T_GSF_ServiceProcess_ClientInfo">ClientInfo</a> class.
+
+**Namespace:**&nbsp;<a href="N_GSF_ServiceProcess">GSF.ServiceProcess</a><br />**Assembly:**&nbsp;GSF.ServiceProcess (in GSF.ServiceProcess.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public ClientInfo()
+```
+
+**VB**<br />
+``` VB
+Public Sub New
+```
+
+**C++**<br />
+``` C++
+public:
+ClientInfo()
+```
+
+**F#**<br />
+``` F#
+new : unit -> ClientInfo
+```
+
+**JavaScript**<br />
+``` JavaScript
+GSF.ServiceProcess.ClientInfo = function();
+```
+
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_ServiceProcess_ClientInfo">ClientInfo Class</a><br /><a href="Overload_GSF_ServiceProcess_ClientInfo__ctor">ClientInfo Overload</a><br /><a href="N_GSF_ServiceProcess">GSF.ServiceProcess Namespace</a><br />

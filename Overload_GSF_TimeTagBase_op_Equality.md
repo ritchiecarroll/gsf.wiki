@@ -1,0 +1,16 @@
+# TimeTagBase.Equality Operator 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_TimeTagBase_op_Equality_2">Equality(DateTime, TimeTagBase)</a></td><td>
+Returns true if *value1* is equal to *value2*.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_TimeTagBase_op_Equality">Equality(TimeTagBase, TimeTagBase)</a></td><td>
+Returns true if *value1* is equal to *value2*.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_TimeTagBase_op_Equality_1">Equality(TimeTagBase, DateTime)</a></td><td>
+Returns true if *value1* is equal to *value2*.</td></tr></table>&nbsp;
+<a href="#timetagbase.equality-operator">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_TimeTagBase">TimeTagBase Class</a><br /><a href="N_GSF">GSF Namespace</a><br />

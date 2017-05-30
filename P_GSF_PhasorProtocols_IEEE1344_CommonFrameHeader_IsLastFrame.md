@@ -1,0 +1,51 @@
+# CommonFrameHeader.IsLastFrame Property 
+ 
+
+Gets or sets flag that determines if this is the last frame image in a series of images representing an entire frame.
+
+**Namespace:**&nbsp;<a href="N_GSF_PhasorProtocols_IEEE1344">GSF.PhasorProtocols.IEEE1344</a><br />**Assembly:**&nbsp;GSF.PhasorProtocols (in GSF.PhasorProtocols.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">bool</a> IsLastFrame { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property IsLastFrame As <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>
+	Get
+	Set
+```
+
+**C++**<br />
+``` C++
+public:
+property <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">bool</a> IsLastFrame {
+	<a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">bool</a> get ();
+	void set (<a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">bool</a> value);
+}
+```
+
+**F#**<br />
+``` F#
+member IsLastFrame : <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">bool</a> with get, set
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+function get_IsLastFrame();
+function set_IsLastFrame(value);
+```
+
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_PhasorProtocols_IEEE1344_CommonFrameHeader">CommonFrameHeader Class</a><br /><a href="N_GSF_PhasorProtocols_IEEE1344">GSF.PhasorProtocols.IEEE1344 Namespace</a><br />

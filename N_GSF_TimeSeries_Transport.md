@@ -1,0 +1,39 @@
+# GSF.TimeSeries.Transport Namespace
+ 
+
+\[Missing <summary> documentation for "N:GSF.TimeSeries.Transport"\]
+
+
+## Classes
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_ClientConnection">ClientConnection</a></td><td>
+Represents a <a href="T_GSF_TimeSeries_Transport_DataSubscriber">DataSubscriber</a> client connection to the <a href="T_GSF_TimeSeries_Transport_DataPublisher">DataPublisher</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_CommandMeasurement">CommandMeasurement</a></td><td>
+Model for measurements published by the subscriber.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_Common">Common</a></td><td>
+Common static methods and extensions for transport library.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_CompactMeasurement">CompactMeasurement</a></td><td>
+Represents a <a href="T_GSF_TimeSeries_IMeasurement">IMeasurement</a> that can be serialized with minimal size.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_CompactMeasurementExtensions">CompactMeasurementExtensions</a></td><td>
+Defines extension functions related to <a href="T_GSF_TimeSeries_Transport_CompactMeasurement">CompactMeasurement</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_DataGapRecoverer">DataGapRecoverer</a></td><td>
+Represents a data gap recovery module.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_DataPublisher">DataPublisher</a></td><td>
+Represents a data publishing server that allows multiple connections for data subscriptions.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_DataSubscriber">DataSubscriber</a></td><td>
+Represents a data subscribing client that will connect to a data publisher for a data subscription.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_DataSubscriber_UserCommandArgs">DataSubscriber.UserCommandArgs</a></td><td>
+EventArgs implementation for handling user commands.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_IClientSubscriptionExtensions">IClientSubscriptionExtensions</a></td><td>
+Defines static extension functions for <a href="T_GSF_TimeSeries_Transport_IClientSubscription">IClientSubscription</a> implementations.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_SerializableMeasurement">SerializableMeasurement</a></td><td>
+Represents a <a href="T_GSF_TimeSeries_IMeasurement">IMeasurement</a> that can be serialized.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_SignalIndexCache">SignalIndexCache</a></td><td>
+Represents a serializable <a href="http://msdn2.microsoft.com/en-us/library/cey1zx63" target="_blank">Guid</a> signal ID to <a href="http://msdn2.microsoft.com/en-us/library/s6eyk10z" target="_blank">UInt16</a> index cross reference.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_SubscriberRightsLookup">SubscriberRightsLookup</a></td><td>
+Represents a lookup table that determines whether a given subscriber has rights to specific signals.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_SubscriptionInfo">SubscriptionInfo</a></td><td>
+Configuration object for data subscriptions.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_SynchronizedSubscriptionInfo">SynchronizedSubscriptionInfo</a></td><td>
+Configuration object for synchronized data subscriptions.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_TemporalClientSubscriptionProxy">TemporalClientSubscriptionProxy</a></td><td>
+Represents an action adapter that exists within a temporal <a href="T_GSF_TimeSeries_Adapters_IaonSession">IaonSession</a> to proxy data back to its parent <a href="T_GSF_TimeSeries_Transport_IClientSubscription">IClientSubscription</a> instance.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_GSF_TimeSeries_Transport_UnsynchronizedSubscriptionInfo">UnsynchronizedSubscriptionInfo</a></td><td>
+Configuration object for unsynchronized data subscriptions.</td></tr></table>
+
+## Interfaces
+&nbsp;<table><tr><th></th><th>Interface</th><th>Description</th></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_GSF_TimeSeries_Transport_IBinaryMeasurement">IBinaryMeasurement</a></td><td>
+Defines a <a href="T_GSF_TimeSeries_IMeasurement">IMeasurement</a> that supports <a href="T_GSF_Parsing_ISupportBinaryImage">ISupportBinaryImage</a>.</td></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_GSF_TimeSeries_Transport_IClientSubscription">IClientSubscription</a></td><td>
+Represents a common set of interfaces for a client adapter subscription to the <a href="T_GSF_TimeSeries_Transport_DataPublisher">DataPublisher</a>.</td></tr></table>
+
+## Enumerations
+&nbsp;<table><tr><th></th><th>Enumeration</th><th>Description</th></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_TimeSeries_Transport_CompressionModes">CompressionModes</a></td><td>
+Enumeration for compression modes supported by the Gateway Exchange Protocol.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_TimeSeries_Transport_DataPacketFlags">DataPacketFlags</a></td><td><a href="T_GSF_TimeSeries_Transport_DataPublisher">DataPublisher</a> data packet flags.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_TimeSeries_Transport_OperationalEncoding">OperationalEncoding</a></td><td>
+Enumeration for character encodings supported by the Gateway Exchange Protocol.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_TimeSeries_Transport_OperationalModes">OperationalModes</a></td><td>
+Operational modes that affect how <a href="T_GSF_TimeSeries_Transport_DataPublisher">DataPublisher</a> and <a href="T_GSF_TimeSeries_Transport_DataSubscriber">DataSubscriber</a> communicate.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_TimeSeries_Transport_SecurityMode">SecurityMode</a></td><td>
+Security modes used by the <a href="T_GSF_TimeSeries_Transport_DataPublisher">DataPublisher</a> to secure data sent over the command channel.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_TimeSeries_Transport_ServerCommand">ServerCommand</a></td><td>
+Server commands received by <a href="T_GSF_TimeSeries_Transport_DataPublisher">DataPublisher</a> and sent by <a href="T_GSF_TimeSeries_Transport_DataSubscriber">DataSubscriber</a>.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_GSF_TimeSeries_Transport_ServerResponse">ServerResponse</a></td><td>
+Server responses sent by <a href="T_GSF_TimeSeries_Transport_DataPublisher">DataPublisher</a> and received by <a href="T_GSF_TimeSeries_Transport_DataSubscriber">DataSubscriber</a>.</td></tr></table>&nbsp;

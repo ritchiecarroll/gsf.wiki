@@ -1,0 +1,48 @@
+# CommonFrameHeader Properties
+ 
+
+The <a href="T_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader">CommonFrameHeader</a> type exposes the following members.
+
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_AsduCount">AsduCount</a></td><td>
+Gets or sets number of ASDUs in this frame.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_AsduLength">AsduLength</a></td><td>
+Gets or sets ASDU length in this frame.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_BinaryImage">BinaryImage</a></td><td>
+Gets the binary image of the common header portion of this frame.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_ConfigurationFrame">ConfigurationFrame</a></td><td>
+Gets or sets current configuration frame.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_ConfigurationRevision">ConfigurationRevision</a></td><td>
+Gets or sets configuration revision;</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_DataLength">DataLength</a></td><td>
+Gets or sets the length of the data in the IEC 61850-90-5 frame (i.e., the <a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_FrameLength">FrameLength</a> minus the header length and checksum: <a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_FrameLength">FrameLength</a> - 8).</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_FractionOfSecond">FractionOfSecond</a></td><td>
+Gets the IEC 61850-90-5 fraction of second.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_FrameLength">FrameLength</a></td><td>
+Gets or sets the IEC 61850-90-5 frame length of this frame.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_FrameType">FrameType</a></td><td>
+Gets the fundamental frame type of this frame.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_GuessConfiguration">GuessConfiguration</a></td><td>
+Gets or sets flag that determines if system should try to guess at a possible configuration given payload size.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_IDCode">IDCode</a></td><td>
+Gets or sets the IEC 61850-90-5 ID code of this frame.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_IgnoreSampleSizeValidationFailures">IgnoreSampleSizeValidationFailures</a></td><td>
+Gets or sets flag that determines if system should ignore sample size validation errors.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_IgnoreSignatureValidationFailures">IgnoreSignatureValidationFailures</a></td><td>
+Gets or sets flag that determines if system should ignore checksum signature validation errors.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_KeyID">KeyID</a></td><td>
+Gets or sets key ID - lookup into table of current keys.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_Length">Length</a></td><td>
+Gets the IEC 61850-90-5 frame header length.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_MsvID">MsvID</a></td><td>
+Gets or sets the MSVID to be used by IEC 61850-90-5 data frames.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_PacketNumber">PacketNumber</a></td><td>
+Gets or sets packet number of this frame.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_ParseRedundantASDUs">ParseRedundantASDUs</a></td><td>
+Gets or sets flag that determines if system should expose redundantly parsed ASDUs.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_PhasorAngleFormat">PhasorAngleFormat</a></td><td>
+Gets or sets the <a href="T_GSF_PhasorProtocols_AngleFormat">AngleFormat</a> for the <a href="T_GSF_PhasorProtocols_IPhasorDefinition">IPhasorDefinition</a> objects.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_PublishFrame">PublishFrame</a></td><td>
+Gets or sets delegate to method used to publish new frames.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_SecondOfCentury">SecondOfCentury</a></td><td>
+Gets the IEC 61850-90-5 second of century.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_SecurityAlgorithm">SecurityAlgorithm</a></td><td>
+Gets or sets security algorithm used by IEC61850-90-5 data frames.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_SignatureAlgorithm">SignatureAlgorithm</a></td><td>
+Gets or sets signature algorithm used by IEC61850-90-5 data frames.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_SpduLength">SpduLength</a></td><td>
+Gets SPDU length.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_State">State</a></td><td>
+Gets or sets the parsing state for the <a href="T_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader">CommonFrameHeader</a> object.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_Timebase">Timebase</a></td><td>
+Gets or sets the IEC 61850-90-5 resolution of fractional time stamps.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_TimeQualityFlags">TimeQualityFlags</a></td><td>
+Gets or sets the IEC 61850-90-5 <a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_TimeQualityFlags">TimeQualityFlags</a>.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_TimeQualityIndicatorCode">TimeQualityIndicatorCode</a></td><td>
+Gets or sets the IEC 61850-90-5 <a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_TimeQualityIndicatorCode">TimeQualityIndicatorCode</a>.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_Timestamp">Timestamp</a></td><td>
+Gets or sets timestamp of this <a href="T_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader">CommonFrameHeader</a>.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_TimeTag">TimeTag</a></td><td>
+Gets time as a <a href="T_GSF_UnixTimeTag">UnixTimeTag</a> representing seconds of current <a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_Timestamp">Timestamp</a>.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_TypeID">TypeID</a></td><td>
+Gets or sets the IEC 61850-90-5 specific frame type of this frame.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_UseETRConfiguration">UseETRConfiguration</a></td><td>
+Gets or sets flag that determines if system should find associated ETR file using MSVID with same name for configuration.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader_Version">Version</a></td><td>
+Gets or sets the IEC 61850-90-5 version of this frame.</td></tr></table>&nbsp;
+<a href="#commonframeheader-properties">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_PhasorProtocols_IEC61850_90_5_CommonFrameHeader">CommonFrameHeader Class</a><br /><a href="N_GSF_PhasorProtocols_IEC61850_90_5">GSF.PhasorProtocols.IEC61850_90_5 Namespace</a><br />

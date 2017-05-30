@@ -1,0 +1,44 @@
+# ChannelMetadata.Name Field
+ 
+
+Channel name.
+
+**Namespace:**&nbsp;<a href="N_GSF_COMTRADE">GSF.COMTRADE</a><br />**Assembly:**&nbsp;GSF.COMTRADE (in GSF.COMTRADE.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> Name
+```
+
+**VB**<br />
+``` VB
+Public Name As <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+```
+
+**C++**<br />
+``` C++
+public:
+<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>^ Name
+```
+
+**F#**<br />
+``` F#
+val mutable Name: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a>
+```
+
+**JavaScript**<br />
+``` JavaScript
+var Name
+```
+
+
+#### Field Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_COMTRADE_ChannelMetadata">ChannelMetadata Structure</a><br /><a href="N_GSF_COMTRADE">GSF.COMTRADE Namespace</a><br />

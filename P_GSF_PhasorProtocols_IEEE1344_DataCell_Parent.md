@@ -1,0 +1,51 @@
+# DataCell.Parent Property 
+ 
+
+Gets or sets the reference to parent <a href="T_GSF_PhasorProtocols_IEEE1344_DataFrame">DataFrame</a> of this <a href="T_GSF_PhasorProtocols_IEEE1344_DataCell">DataCell</a>.
+
+**Namespace:**&nbsp;<a href="N_GSF_PhasorProtocols_IEEE1344">GSF.PhasorProtocols.IEEE1344</a><br />**Assembly:**&nbsp;GSF.PhasorProtocols (in GSF.PhasorProtocols.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public <a href="T_GSF_PhasorProtocols_IEEE1344_DataFrame">DataFrame</a> Parent { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property Parent As <a href="T_GSF_PhasorProtocols_IEEE1344_DataFrame">DataFrame</a>
+	Get
+	Set
+```
+
+**C++**<br />
+``` C++
+public:
+property <a href="T_GSF_PhasorProtocols_IEEE1344_DataFrame">DataFrame</a>^ Parent {
+	<a href="T_GSF_PhasorProtocols_IEEE1344_DataFrame">DataFrame</a>^ get ();
+	void set (<a href="T_GSF_PhasorProtocols_IEEE1344_DataFrame">DataFrame</a>^ value);
+}
+```
+
+**F#**<br />
+``` F#
+member Parent : <a href="T_GSF_PhasorProtocols_IEEE1344_DataFrame">DataFrame</a> with get, set
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+function get_Parent();
+function set_Parent(value);
+```
+
+
+#### Property Value
+Type: <a href="T_GSF_PhasorProtocols_IEEE1344_DataFrame">DataFrame</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_PhasorProtocols_IEEE1344_DataCell">DataCell Class</a><br /><a href="N_GSF_PhasorProtocols_IEEE1344">GSF.PhasorProtocols.IEEE1344 Namespace</a><br />

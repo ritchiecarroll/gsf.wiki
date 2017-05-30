@@ -1,0 +1,15 @@
+# CategorizedSettingsElement.ValueAsUInt32 Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Configuration_CategorizedSettingsElement_ValueAsUInt32">ValueAsUInt32()</a></td><td>
+Gets the setting value as an unsigned int.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Configuration_CategorizedSettingsElement_ValueAsUInt32_1">ValueAsUInt32(UInt32)</a></td><td>
+Gets the setting value as an unsigned int.</td></tr></table>&nbsp;
+<a href="#categorizedsettingselement.valueasuint32-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Configuration_CategorizedSettingsElement">CategorizedSettingsElement Class</a><br /><a href="N_GSF_Configuration">GSF.Configuration Namespace</a><br />

@@ -1,0 +1,62 @@
+# ClientSideExtensions.SetDefaultButton Method 
+ 
+
+Registers a default button to be activated when the ENTER key is pressed inside this *textbox*.
+
+**Namespace:**&nbsp;<a href="N_GSF_Web_UI">GSF.Web.UI</a><br />**Assembly:**&nbsp;GSF.Web (in GSF.Web.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static void SetDefaultButton(
+	this <a href="http://msdn2.microsoft.com/en-us/library/4b1xz97b" target="_blank">TextBox</a> textbox,
+	<a href="http://msdn2.microsoft.com/en-us/library/983zwx2h" target="_blank">Control</a> control
+)
+```
+
+**VB**<br />
+``` VB
+<<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>>
+Public Shared Sub SetDefaultButton ( 
+	textbox As <a href="http://msdn2.microsoft.com/en-us/library/4b1xz97b" target="_blank">TextBox</a>,
+	control As <a href="http://msdn2.microsoft.com/en-us/library/983zwx2h" target="_blank">Control</a>
+)
+```
+
+**C++**<br />
+``` C++
+public:
+[<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>]
+static void SetDefaultButton(
+	<a href="http://msdn2.microsoft.com/en-us/library/4b1xz97b" target="_blank">TextBox</a>^ textbox, 
+	<a href="http://msdn2.microsoft.com/en-us/library/983zwx2h" target="_blank">Control</a>^ control
+)
+```
+
+**F#**<br />
+``` F#
+[<<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>>]
+static member SetDefaultButton : 
+        textbox : <a href="http://msdn2.microsoft.com/en-us/library/4b1xz97b" target="_blank">TextBox</a> * 
+        control : <a href="http://msdn2.microsoft.com/en-us/library/983zwx2h" target="_blank">Control</a> -> unit 
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+GSF.Web.UI.ClientSideExtensions.SetDefaultButton = function(textbox, control);
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>textbox</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/4b1xz97b" target="_blank">System.Web.UI.WebControls.TextBox</a><br /><a href="http://msdn2.microsoft.com/en-us/library/4b1xz97b" target="_blank">TextBox</a> for which the default button is to be registered.</dd><dt>control</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/983zwx2h" target="_blank">System.Web.UI.Control</a><br />Button <a href="http://msdn2.microsoft.com/en-us/library/983zwx2h" target="_blank">Control</a> to be assigned as the default action handler.</dd></dl>
+
+#### Usage Note
+In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/4b1xz97b" target="_blank">TextBox</a>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Web_UI_ClientSideExtensions">ClientSideExtensions Class</a><br /><a href="N_GSF_Web_UI">GSF.Web.UI Namespace</a><br />

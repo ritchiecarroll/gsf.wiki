@@ -1,0 +1,58 @@
+# TouchTone.GetTouchTones Method (String)
+ 
+
+Get array of touch tones for given string.
+
+**Namespace:**&nbsp;<a href="N_GSF_Media_Sound">GSF.Media.Sound</a><br />**Assembly:**&nbsp;GSF.Media (in GSF.Media.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static <a href="T_GSF_Media_Sound_DTMF">DTMF</a>[] GetTouchTones(
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> keys
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Function GetTouchTones ( 
+	keys As <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+) As <a href="T_GSF_Media_Sound_DTMF">DTMF</a>()
+```
+
+**C++**<br />
+``` C++
+public:
+static array<<a href="T_GSF_Media_Sound_DTMF">DTMF</a>^>^ GetTouchTones(
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>^ keys
+)
+```
+
+**F#**<br />
+``` F#
+static member GetTouchTones : 
+        keys : <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> -> <a href="T_GSF_Media_Sound_DTMF">DTMF</a>[] 
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+GSF.Media.Sound.TouchTone.GetTouchTones = function(keys);
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>keys</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />String of touch tone characters to convert to touch tones.</dd></dl>
+
+#### Return Value
+Type: <a href="T_GSF_Media_Sound_DTMF">DTMF</a>[]<br />Array of touch tones for given string.
+
+## Remarks
+Non-touch tone characters are ignored. Commas are interpreted as a one second pause.
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Media_Sound_TouchTone">TouchTone Class</a><br /><a href="Overload_GSF_Media_Sound_TouchTone_GetTouchTones">GetTouchTones Overload</a><br /><a href="N_GSF_Media_Sound">GSF.Media.Sound Namespace</a><br />

@@ -1,0 +1,42 @@
+# LogicalThread.Clear Method 
+ 
+
+Clears all actions from the logical thread.
+
+**Namespace:**&nbsp;<a href="N_GSF_Threading">GSF.Threading</a><br />**Assembly:**&nbsp;GSF.Core (in GSF.Core.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public void Clear()
+```
+
+**VB**<br />
+``` VB
+Public Sub Clear
+```
+
+**C++**<br />
+``` C++
+public:
+void Clear()
+```
+
+**F#**<br />
+``` F#
+member Clear : unit -> unit 
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+function Clear();
+```
+
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Threading_LogicalThread">LogicalThread Class</a><br /><a href="N_GSF_Threading">GSF.Threading Namespace</a><br />

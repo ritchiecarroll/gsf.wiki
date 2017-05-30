@@ -1,0 +1,63 @@
+# EndianOrder.CopyBytes Method (Int16, Byte[], Int32)
+ 
+
+Copies the specified 16-bit signed integer value as an array of 2 bytes in the target endian-order to the destination array.
+
+**Namespace:**&nbsp;<a href="N_GSF">GSF</a><br />**Assembly:**&nbsp;GSF.Core (in GSF.Core.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">int</a> CopyBytes(
+	<a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">short</a> value,
+	<a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">byte</a>[] destinationArray,
+	<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">int</a> destinationIndex
+)
+```
+
+**VB**<br />
+``` VB
+Public Function CopyBytes ( 
+	value As <a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">Short</a>,
+	destinationArray As <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">Byte</a>(),
+	destinationIndex As <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Integer</a>
+) As <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Integer</a>
+```
+
+**C++**<br />
+``` C++
+public:
+<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">int</a> CopyBytes(
+	<a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">short</a> value, 
+	array<<a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">unsigned char</a>>^ destinationArray, 
+	<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">int</a> destinationIndex
+)
+```
+
+**F#**<br />
+``` F#
+member CopyBytes : 
+        value : <a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">int16</a> * 
+        destinationArray : <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">byte</a>[] * 
+        destinationIndex : <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">int</a> -> <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">int</a> 
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+function CopyBytes(value, destinationArray, destinationIndex);
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">System.Int16</a><br />The number to convert and copy.</dd><dt>destinationArray</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a>[]<br />The destination buffer.</dd><dt>destinationIndex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The byte offset into *destinationArray*.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />Length of bytes copied into array based on size of *value*.
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_EndianOrder">EndianOrder Class</a><br /><a href="Overload_GSF_EndianOrder_CopyBytes">CopyBytes Overload</a><br /><a href="N_GSF">GSF Namespace</a><br />

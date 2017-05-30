@@ -1,0 +1,83 @@
+# WebPageController.GetPage Method (String, String, String, String, String, CancellationToken)
+ 
+
+Sub-folder request handler - depth 4.
+
+**Namespace:**&nbsp;<a href="N_GSF_Web_Hosting">GSF.Web.Hosting</a><br />**Assembly:**&nbsp;GSF.Web (in GSF.Web.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+[<a href="http://msdn2.microsoft.com/en-us/library/dn433929" target="_blank">RouteAttribute</a>("{folder1}/{folder2}/{folder3}/{folder4}/{pageName}")]
+[<a href="http://msdn2.microsoft.com/en-us/library/hh834620" target="_blank">HttpGetAttribute</a>]
+public <a href="http://msdn2.microsoft.com/en-us/library/dd321424" target="_blank">Task</a><<a href="http://msdn2.microsoft.com/en-us/library/hh159046" target="_blank">HttpResponseMessage</a>> GetPage(
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> folder1,
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> folder2,
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> folder3,
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> folder4,
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> pageName,
+	<a href="http://msdn2.microsoft.com/en-us/library/dd384802" target="_blank">CancellationToken</a> cancellationToken
+)
+```
+
+**VB**<br />
+``` VB
+<<a href="http://msdn2.microsoft.com/en-us/library/dn433929" target="_blank">RouteAttribute</a>("{folder1}/{folder2}/{folder3}/{folder4}/{pageName}")>
+<<a href="http://msdn2.microsoft.com/en-us/library/hh834620" target="_blank">HttpGetAttribute</a>>
+Public Function GetPage ( 
+	folder1 As <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>,
+	folder2 As <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>,
+	folder3 As <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>,
+	folder4 As <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>,
+	pageName As <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>,
+	cancellationToken As <a href="http://msdn2.microsoft.com/en-us/library/dd384802" target="_blank">CancellationToken</a>
+) As <a href="http://msdn2.microsoft.com/en-us/library/dd321424" target="_blank">Task</a>(Of <a href="http://msdn2.microsoft.com/en-us/library/hh159046" target="_blank">HttpResponseMessage</a>)
+```
+
+**C++**<br />
+``` C++
+public:
+[<a href="http://msdn2.microsoft.com/en-us/library/dn433929" target="_blank">RouteAttribute</a>(L"{folder1}/{folder2}/{folder3}/{folder4}/{pageName}")]
+[<a href="http://msdn2.microsoft.com/en-us/library/hh834620" target="_blank">HttpGetAttribute</a>]
+<a href="http://msdn2.microsoft.com/en-us/library/dd321424" target="_blank">Task</a><<a href="http://msdn2.microsoft.com/en-us/library/hh159046" target="_blank">HttpResponseMessage</a>^>^ GetPage(
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>^ folder1, 
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>^ folder2, 
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>^ folder3, 
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>^ folder4, 
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>^ pageName, 
+	<a href="http://msdn2.microsoft.com/en-us/library/dd384802" target="_blank">CancellationToken</a> cancellationToken
+)
+```
+
+**F#**<br />
+``` F#
+[<<a href="http://msdn2.microsoft.com/en-us/library/dn433929" target="_blank">RouteAttribute</a>("{folder1}/{folder2}/{folder3}/{folder4}/{pageName}")>]
+[<<a href="http://msdn2.microsoft.com/en-us/library/hh834620" target="_blank">HttpGetAttribute</a>>]
+member GetPage : 
+        folder1 : <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> * 
+        folder2 : <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> * 
+        folder3 : <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> * 
+        folder4 : <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> * 
+        pageName : <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> * 
+        cancellationToken : <a href="http://msdn2.microsoft.com/en-us/library/dd384802" target="_blank">CancellationToken</a> -> <a href="http://msdn2.microsoft.com/en-us/library/dd321424" target="_blank">Task</a><<a href="http://msdn2.microsoft.com/en-us/library/hh159046" target="_blank">HttpResponseMessage</a>> 
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+function GetPage(folder1, folder2, folder3, folder4, pageName, cancellationToken);
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>folder1</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />First folder.</dd><dt>folder2</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Second folder.</dd><dt>folder3</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Third folder.</dd><dt>folder4</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Fourth folder.</dd><dt>pageName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Page name to render.</dd><dt>cancellationToken</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/dd384802" target="_blank">System.Threading.CancellationToken</a><br />Propagates notification from client that operations should be canceled.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/dd321424" target="_blank">Task</a>(<a href="http://msdn2.microsoft.com/en-us/library/hh159046" target="_blank">HttpResponseMessage</a>)<br />Rendered page result for given page and path.
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Web_Hosting_WebPageController">WebPageController Class</a><br /><a href="Overload_GSF_Web_Hosting_WebPageController_GetPage">GetPage Overload</a><br /><a href="N_GSF_Web_Hosting">GSF.Web.Hosting Namespace</a><br />

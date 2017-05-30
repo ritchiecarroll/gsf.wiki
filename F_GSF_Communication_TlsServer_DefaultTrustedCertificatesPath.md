@@ -1,0 +1,44 @@
+# TlsServer.DefaultTrustedCertificatesPath Field
+ 
+
+Specifies the default value for the <a href="P_GSF_Communication_TlsServer_TrustedCertificatesPath">TrustedCertificatesPath</a> property.
+
+**Namespace:**&nbsp;<a href="N_GSF_Communication">GSF.Communication</a><br />**Assembly:**&nbsp;GSF.Communication (in GSF.Communication.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public readonly <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> DefaultTrustedCertificatesPath
+```
+
+**VB**<br />
+``` VB
+Public ReadOnly DefaultTrustedCertificatesPath As <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+```
+
+**C++**<br />
+``` C++
+public:
+initonly <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>^ DefaultTrustedCertificatesPath
+```
+
+**F#**<br />
+``` F#
+val DefaultTrustedCertificatesPath: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a>
+```
+
+**JavaScript**<br />
+``` JavaScript
+var DefaultTrustedCertificatesPath
+```
+
+
+#### Field Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Communication_TlsServer">TlsServer Class</a><br /><a href="N_GSF_Communication">GSF.Communication Namespace</a><br />

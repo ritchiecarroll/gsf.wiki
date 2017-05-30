@@ -1,0 +1,75 @@
+# WaitHandleExtensions.WaitAll Method (IEnumerable(ManualResetEventSlim), CancellationToken)
+ 
+
+Waits for all the specified <a href="http://msdn2.microsoft.com/en-us/library/dd270790" target="_blank">ManualResetEventSlim</a> elements to receive a signal.
+
+**Namespace:**&nbsp;<a href="N_GSF_Threading">GSF.Threading</a><br />**Assembly:**&nbsp;GSF.Core (in GSF.Core.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">bool</a> WaitAll(
+	this <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a><<a href="http://msdn2.microsoft.com/en-us/library/dd270790" target="_blank">ManualResetEventSlim</a>> resetEvents,
+	<a href="T_GSF_Threading_CancellationToken">CancellationToken</a> cancellationToken = null
+)
+```
+
+**VB**<br />
+``` VB
+<<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>>
+Public Shared Function WaitAll ( 
+	resetEvents As <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a>(Of <a href="http://msdn2.microsoft.com/en-us/library/dd270790" target="_blank">ManualResetEventSlim</a>),
+	Optional cancellationToken As <a href="T_GSF_Threading_CancellationToken">CancellationToken</a> = Nothing
+) As <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>
+```
+
+**C++**<br />
+``` C++
+public:
+[<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>]
+static <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">bool</a> WaitAll(
+	<a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a><<a href="http://msdn2.microsoft.com/en-us/library/dd270790" target="_blank">ManualResetEventSlim</a>^>^ resetEvents, 
+	<a href="T_GSF_Threading_CancellationToken">CancellationToken</a>^ cancellationToken = nullptr
+)
+```
+
+**F#**<br />
+``` F#
+[<<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>>]
+static member WaitAll : 
+        resetEvents : <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a><<a href="http://msdn2.microsoft.com/en-us/library/dd270790" target="_blank">ManualResetEventSlim</a>> * 
+        ?cancellationToken : <a href="T_GSF_Threading_CancellationToken">CancellationToken</a> 
+(* Defaults:
+        let _cancellationToken = defaultArg cancellationToken null
+*)
+-> <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">bool</a> 
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+GSF.Threading.WaitHandleExtensions.WaitAll = function(resetEvents, cancellationToken);
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>resetEvents</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">System.Collections.Generic.IEnumerable</a>(<a href="http://msdn2.microsoft.com/en-us/library/dd270790" target="_blank">ManualResetEventSlim</a>)<br />Collection of <a href="http://msdn2.microsoft.com/en-us/library/dd270790" target="_blank">ManualResetEventSlim</a> elements to operate on.</dd><dt>cancellationToken (Optional)</dt><dd>Type: <a href="T_GSF_Threading_CancellationToken">GSF.Threading.CancellationToken</a><br />A <a href="T_GSF_Threading_CancellationToken">CancellationToken</a> to observe, if any.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` when every <a href="http://msdn2.microsoft.com/en-us/library/dd270790" target="_blank">ManualResetEventSlim</a> element has received a signal; otherwise the method never returns unless cancelled.
+
+#### Usage Note
+In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a>(<a href="http://msdn2.microsoft.com/en-us/library/dd270790" target="_blank">ManualResetEventSlim</a>). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+
+## Exceptions
+&nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/27426hcy" target="_blank">ArgumentNullException</a></td><td>*resetEvents* is `null`.</td></tr></table>
+
+## Remarks
+Using <a href="http://msdn2.microsoft.com/en-us/library/z6w25xa6" target="_blank">WaitAll(WaitHandle[])</a> will cause all <a href="http://msdn2.microsoft.com/en-us/library/dd270790" target="_blank">ManualResetEventSlim</a> elements to be upgraded to a standard <a href="http://msdn2.microsoft.com/en-us/library/2ssskfws" target="_blank">ManualResetEvent</a>, these overloads allow similar functionality without incurring unconditional inflation of the underlying <a href="http://msdn2.microsoft.com/en-us/library/2ssskfws" target="_blank">ManualResetEvent</a>.
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Threading_WaitHandleExtensions">WaitHandleExtensions Class</a><br /><a href="Overload_GSF_Threading_WaitHandleExtensions_WaitAll">WaitAll Overload</a><br /><a href="N_GSF_Threading">GSF.Threading Namespace</a><br />

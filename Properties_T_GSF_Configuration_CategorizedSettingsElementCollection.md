@@ -1,0 +1,64 @@
+# CategorizedSettingsElementCollection Properties
+ 
+
+The <a href="T_GSF_Configuration_CategorizedSettingsElementCollection">CategorizedSettingsElementCollection</a> type exposes the following members.
+
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134167" target="_blank">AddElementName</a></td><td>
+Gets or sets the name of the <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a> to associate with the add operation in the <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a> when overridden in a derived class.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134168" target="_blank">ClearElementName</a></td><td>
+Gets or sets the name for the <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a> to associate with the clear operation in the <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a> when overridden in a derived class.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/x4skd9kd" target="_blank">CollectionType</a></td><td>
+Gets the type of the <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a>.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/yf0s34t1" target="_blank">Count</a></td><td>
+Gets the number of elements in the collection.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/dd412601" target="_blank">CurrentConfiguration</a></td><td>
+Gets a reference to the top-level <a href="http://msdn2.microsoft.com/en-us/library/s7kc101z" target="_blank">Configuration</a> instance that represents the configuration hierarchy that the current <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a> instance belongs to.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134142" target="_blank">ElementInformation</a></td><td>
+Gets an <a href="http://msdn2.microsoft.com/en-us/library/ms134413" target="_blank">ElementInformation</a> object that contains the non-customizable information and functionality of the <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a> object.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/8f06bh6s" target="_blank">ElementName</a></td><td>
+Gets the name used to identify this collection of elements in the configuration file when overridden in a derived class.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134143" target="_blank">ElementProperty</a></td><td>
+Gets the <a href="http://msdn2.microsoft.com/en-us/library/ms134174" target="_blank">ConfigurationElementProperty</a> object that represents the <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a> object itself.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/adedfexe" target="_blank">EmitClear</a></td><td>
+Gets or sets a value that specifies whether the collection has been cleared.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134144" target="_blank">EvaluationContext</a></td><td>
+Gets the <a href="http://msdn2.microsoft.com/en-us/library/ms134368" target="_blank">ContextInformation</a> object for the <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a> object.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/hh136640" target="_blank">HasContext</a></td><td>
+Gets a value that indicates whether the <a href="http://msdn2.microsoft.com/en-us/library/dd412601" target="_blank">CurrentConfiguration</a> property is null.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134169" target="_blank">IsSynchronized</a></td><td>
+Gets a value indicating whether access to the collection is synchronized.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/es150ftc" target="_blank">Item(ConfigurationProperty)</a></td><td>
+Gets or sets a property or attribute of this configuration element.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Configuration_CategorizedSettingsElementCollection_Item">Item(Int32)</a></td><td>
+Gets or sets the <a href="T_GSF_Configuration_CategorizedSettingsElement">CategorizedSettingsElement</a> object at the specified index.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Configuration_CategorizedSettingsElementCollection_Item_1">Item(String)</a></td><td>
+Gets the <a href="T_GSF_Configuration_CategorizedSettingsElement">CategorizedSettingsElement</a> object with the specified name.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Configuration_CategorizedSettingsElementCollection_Item_2">Item(String, Boolean)</a></td><td>
+Gets the <a href="T_GSF_Configuration_CategorizedSettingsElement">CategorizedSettingsElement</a> object with the specified name.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134146" target="_blank">LockAllAttributesExcept</a></td><td>
+Gets the collection of locked attributes.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134147" target="_blank">LockAllElementsExcept</a></td><td>
+Gets the collection of locked elements.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134148" target="_blank">LockAttributes</a></td><td>
+Gets the collection of locked attributes
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134149" target="_blank">LockElements</a></td><td>
+Gets the collection of locked elements.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134150" target="_blank">LockItem</a></td><td>
+Gets or sets a value indicating whether the element is locked.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Configuration_CategorizedSettingsElementCollection_Name">Name</a></td><td>
+Gets or sets the name of the <a href="T_GSF_Configuration_CategorizedSettingsElementCollection">CategorizedSettingsElementCollection</a>.</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/3kx8tt8d" target="_blank">Properties</a></td><td>
+Gets the collection of properties.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134170" target="_blank">RemoveElementName</a></td><td>
+Gets or sets the name of the <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a> to associate with the remove operation in the <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a> when overridden in a derived class.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Configuration_CategorizedSettingsElementCollection_Section">Section</a></td><td>
+Gets or sets the <a href="T_GSF_Configuration_CategorizedSettingsSection">CategorizedSettingsSection</a> to which this <a href="T_GSF_Configuration_CategorizedSettingsElementCollection">CategorizedSettingsElementCollection</a> belongs.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms134171" target="_blank">SyncRoot</a></td><td>
+Gets an object used to synchronize access to the <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a>.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ea6s6hb8" target="_blank">ThrowOnDuplicate</a></td><td>
+Gets a value indicating whether an attempt to add a duplicate <a href="http://msdn2.microsoft.com/en-us/library/kyx77cz3" target="_blank">ConfigurationElement</a> to the <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a> will cause an exception to be thrown.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/a35we8et" target="_blank">ConfigurationElementCollection</a>.)</td></tr></table>&nbsp;
+<a href="#categorizedsettingselementcollection-properties">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Configuration_CategorizedSettingsElementCollection">CategorizedSettingsElementCollection Class</a><br /><a href="N_GSF_Configuration">GSF.Configuration Namespace</a><br />

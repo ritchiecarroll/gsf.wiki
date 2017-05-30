@@ -1,0 +1,65 @@
+# DataExtensions.RetrieveDataSet Method (SqlCommand, String)
+ 
+
+Executes the SQL statement using <a href="http://msdn2.microsoft.com/en-us/library/z4956bkc" target="_blank">SqlCommand</a>, and returns the <a href="http://msdn2.microsoft.com/en-us/library/bwy42y0e" target="_blank">DataSet</a> that may contain multiple table depending on the SQL statement.
+
+**Namespace:**&nbsp;<a href="N_GSF_Data">GSF.Data</a><br />**Assembly:**&nbsp;GSF.Core (in GSF.Core.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static <a href="http://msdn2.microsoft.com/en-us/library/bwy42y0e" target="_blank">DataSet</a> RetrieveDataSet(
+	this <a href="http://msdn2.microsoft.com/en-us/library/z4956bkc" target="_blank">SqlCommand</a> command,
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> sql
+)
+```
+
+**VB**<br />
+``` VB
+<<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>>
+Public Shared Function RetrieveDataSet ( 
+	command As <a href="http://msdn2.microsoft.com/en-us/library/z4956bkc" target="_blank">SqlCommand</a>,
+	sql As <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+) As <a href="http://msdn2.microsoft.com/en-us/library/bwy42y0e" target="_blank">DataSet</a>
+```
+
+**C++**<br />
+``` C++
+public:
+[<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>]
+static <a href="http://msdn2.microsoft.com/en-us/library/bwy42y0e" target="_blank">DataSet</a>^ RetrieveDataSet(
+	<a href="http://msdn2.microsoft.com/en-us/library/z4956bkc" target="_blank">SqlCommand</a>^ command, 
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>^ sql
+)
+```
+
+**F#**<br />
+``` F#
+[<<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>>]
+static member RetrieveDataSet : 
+        command : <a href="http://msdn2.microsoft.com/en-us/library/z4956bkc" target="_blank">SqlCommand</a> * 
+        sql : <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> -> <a href="http://msdn2.microsoft.com/en-us/library/bwy42y0e" target="_blank">DataSet</a> 
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+GSF.Data.DataExtensions.RetrieveDataSet = function(command, sql);
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>command</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/z4956bkc" target="_blank">System.Data.SqlClient.SqlCommand</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/z4956bkc" target="_blank">SqlCommand</a> to use for executing the SQL statement.</dd><dt>sql</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The SQL statement to be executed.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/bwy42y0e" target="_blank">DataSet</a><br />A <a href="http://msdn2.microsoft.com/en-us/library/bwy42y0e" target="_blank">DataSet</a> object.
+
+#### Usage Note
+In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/z4956bkc" target="_blank">SqlCommand</a>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Data_DataExtensions">DataExtensions Class</a><br /><a href="Overload_GSF_Data_DataExtensions_RetrieveDataSet">RetrieveDataSet Overload</a><br /><a href="N_GSF_Data">GSF.Data Namespace</a><br />

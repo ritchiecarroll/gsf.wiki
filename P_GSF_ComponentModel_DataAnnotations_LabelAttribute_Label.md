@@ -1,0 +1,49 @@
+# LabelAttribute.Label Property 
+ 
+
+Gets UI label for modeled table field.
+
+**Namespace:**&nbsp;<a href="N_GSF_ComponentModel_DataAnnotations">GSF.ComponentModel.DataAnnotations</a><br />**Assembly:**&nbsp;GSF.Core (in GSF.Core.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> Label { get; }
+```
+
+**VB**<br />
+``` VB
+Public ReadOnly Property Label As <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+	Get
+```
+
+**C++**<br />
+``` C++
+public:
+property <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>^ Label {
+	<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>^ get ();
+}
+```
+
+**F#**<br />
+``` F#
+member Label : <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">string</a> with get
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+function get_Label();
+
+```
+
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_ComponentModel_DataAnnotations_LabelAttribute">LabelAttribute Class</a><br /><a href="N_GSF_ComponentModel_DataAnnotations">GSF.ComponentModel.DataAnnotations Namespace</a><br />

@@ -1,0 +1,71 @@
+# AdoMetadataProvider Methods
+ 
+
+The <a href="T_GSF_Historian_MetadataProviders_AdoMetadataProvider">AdoMetadataProvider</a> type exposes the following members.
+
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/2ch65xad" target="_blank">CreateObjRef</a></td><td>
+Creates an object that contains all the relevant information required to generate a proxy used to communicate with a remote object.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">MarshalByRefObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Adapters_Adapter_Dispose">Dispose()</a></td><td>
+Releases all the resources used by the <a href="T_GSF_Adapters_Adapter">Adapter</a>.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Historian_MetadataProviders_MetadataProviderBase_Dispose">Dispose(Boolean)</a></td><td>
+Releases the unmanaged resources used by the metadata provider and optionally releases the managed resources.
+ (Inherited from <a href="T_GSF_Historian_MetadataProviders_MetadataProviderBase">MetadataProviderBase</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
+Determines whether the specified object is equal to the current object.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Adapters_Adapter_Finalize">Finalize</a></td><td>
+Releases the unmanaged resources before the <a href="T_GSF_Adapters_Adapter">Adapter</a> is reclaimed by <a href="http://msdn2.microsoft.com/en-us/library/a0fwz4wc" target="_blank">GC</a>.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/zdee4b3y" target="_blank">GetHashCode</a></td><td>
+Serves as the default hash function.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/c6y7316f" target="_blank">GetLifetimeService</a></td><td>
+Retrieves the current lifetime service object that controls the lifetime policy for this instance.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">MarshalByRefObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/dfwy45w9" target="_blank">GetType</a></td><td>
+Gets the <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a> of the current instance.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Historian_MetadataProviders_MetadataProviderBase_Initialize">Initialize</a></td><td>
+Initializes the metadata provider.
+ (Inherited from <a href="T_GSF_Historian_MetadataProviders_MetadataProviderBase">MetadataProviderBase</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/zwt5tzck" target="_blank">InitializeLifetimeService</a></td><td>
+Obtains a lifetime service object to control the lifetime policy for this instance.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">MarshalByRefObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Historian_MetadataProviders_AdoMetadataProvider_LoadSettings">LoadSettings</a></td><td>
+Loads saved <a href="T_GSF_Historian_MetadataProviders_AdoMetadataProvider">AdoMetadataProvider</a> settings from the config file if the <a href="P_GSF_Adapters_Adapter_PersistSettings">PersistSettings</a> property is set to true.
+ (Overrides <a href="M_GSF_Historian_MetadataProviders_MetadataProviderBase_LoadSettings">MetadataProviderBase.LoadSettings()</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/57ctke0a" target="_blank">MemberwiseClone()</a></td><td>
+Creates a shallow copy of the current <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms131262" target="_blank">MemberwiseClone(Boolean)</a></td><td>
+Creates a shallow copy of the current <a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">MarshalByRefObject</a> object.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">MarshalByRefObject</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Adapters_Adapter_OnDisposed">OnDisposed</a></td><td>
+Raises the <a href="E_GSF_Adapters_Adapter_Disposed">Disposed</a> event.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Adapters_Adapter_OnExecutionException">OnExecutionException</a></td><td>
+Raises the <a href="E_GSF_Adapters_Adapter_ExecutionException">ExecutionException</a> event.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Historian_MetadataProviders_MetadataProviderBase_OnMetadataRefreshComplete">OnMetadataRefreshComplete</a></td><td>
+Raises the <a href="E_GSF_Historian_MetadataProviders_MetadataProviderBase_MetadataRefreshComplete">MetadataRefreshComplete</a> event.
+ (Inherited from <a href="T_GSF_Historian_MetadataProviders_MetadataProviderBase">MetadataProviderBase</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Historian_MetadataProviders_MetadataProviderBase_OnMetadataRefreshException">OnMetadataRefreshException</a></td><td>
+Raises the <a href="E_GSF_Historian_MetadataProviders_MetadataProviderBase_MetadataRefreshException">MetadataRefreshException</a> event.
+ (Inherited from <a href="T_GSF_Historian_MetadataProviders_MetadataProviderBase">MetadataProviderBase</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Historian_MetadataProviders_MetadataProviderBase_OnMetadataRefreshStart">OnMetadataRefreshStart</a></td><td>
+Raises the <a href="E_GSF_Historian_MetadataProviders_MetadataProviderBase_MetadataRefreshStart">MetadataRefreshStart</a> event.
+ (Inherited from <a href="T_GSF_Historian_MetadataProviders_MetadataProviderBase">MetadataProviderBase</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Historian_MetadataProviders_MetadataProviderBase_OnMetadataRefreshTimeout">OnMetadataRefreshTimeout</a></td><td>
+Raises the <a href="E_GSF_Historian_MetadataProviders_MetadataProviderBase_MetadataRefreshTimeout">MetadataRefreshTimeout</a> event.
+ (Inherited from <a href="T_GSF_Historian_MetadataProviders_MetadataProviderBase">MetadataProviderBase</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Adapters_Adapter_OnStatusUpdate">OnStatusUpdate</a></td><td>
+Raises the <a href="E_GSF_Adapters_Adapter_StatusUpdate">StatusUpdate</a> event.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Historian_MetadataProviders_MetadataProviderBase_Refresh">Refresh</a></td><td>
+Refreshes the <a href="P_GSF_Historian_MetadataProviders_MetadataProviderBase_Metadata">Metadata</a> from an external source.
+ (Inherited from <a href="T_GSF_Historian_MetadataProviders_MetadataProviderBase">MetadataProviderBase</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Historian_MetadataProviders_AdoMetadataProvider_RefreshMetadata">RefreshMetadata</a></td><td>
+Refreshes the <a href="P_GSF_Historian_MetadataProviders_MetadataProviderBase_Metadata">Metadata</a> from an ADO.NET based data store.
+ (Overrides <a href="M_GSF_Historian_MetadataProviders_MetadataProviderBase_RefreshMetadata">MetadataProviderBase.RefreshMetadata()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Historian_MetadataProviders_AdoMetadataProvider_SaveSettings">SaveSettings</a></td><td>
+Saves <a href="T_GSF_Historian_MetadataProviders_AdoMetadataProvider">AdoMetadataProvider</a> settings to the config file if the <a href="P_GSF_Adapters_Adapter_PersistSettings">PersistSettings</a> property is set to true.
+ (Overrides <a href="M_GSF_Historian_MetadataProviders_MetadataProviderBase_SaveSettings">MetadataProviderBase.SaveSettings()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td>
+Returns a string that represents the current object.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table>&nbsp;
+<a href="#adometadataprovider-methods">Back to Top</a>
+
+## Extension Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_GSF_EnumExtensions_GetEnumValueOrDefault">GetEnumValueOrDefault(Type, Object)</a></td><td>Overloaded.  
+Gets the enumeration constant for value, if defined in the enumeration, or a default value.
+ (Defined by <a href="T_GSF_EnumExtensions">EnumExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_GSF_EnumExtensions_GetEnumValueOrDefault__1">GetEnumValueOrDefault(T)(Object)</a></td><td>Overloaded.  
+Gets the enumeration constant for this value, if defined in the enumeration, or a default value.
+ (Defined by <a href="T_GSF_EnumExtensions">EnumExtensions</a>.)</td></tr></table>&nbsp;
+<a href="#adometadataprovider-methods">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Historian_MetadataProviders_AdoMetadataProvider">AdoMetadataProvider Class</a><br /><a href="N_GSF_Historian_MetadataProviders">GSF.Historian.MetadataProviders Namespace</a><br />

@@ -1,0 +1,286 @@
+# SelfHostingService Class
+ 
+
+A base class for web service that can send and receive data over REST (Representational State Transfer) interface.
+
+
+## Inheritance Hierarchy
+<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">System.MarshalByRefObject</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_GSF_Adapters_Adapter">GSF.Adapters.Adapter</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GSF.ServiceModel.SelfHostingService<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_GSF_Historian_DataServices_DataService">GSF.Historian.DataServices.DataService</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_GSF_ServiceBus_ServiceBusService">GSF.ServiceBus.ServiceBusService</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_GSF_Web_Embedded_SecurityService">GSF.Web.Embedded.SecurityService</a><br />
+**Namespace:**&nbsp;<a href="N_GSF_ServiceModel">GSF.ServiceModel</a><br />**Assembly:**&nbsp;GSF.ServiceModel (in GSF.ServiceModel.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public class SelfHostingService : <a href="T_GSF_Adapters_Adapter">Adapter</a>, 
+	<a href="T_GSF_ServiceModel_ISelfHostingService">ISelfHostingService</a>, <a href="T_GSF_Adapters_IAdapter">IAdapter</a>, <a href="T_GSF_ISupportLifecycle">ISupportLifecycle</a>, <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a>, <a href="T_GSF_IProvideStatus">IProvideStatus</a>, 
+	<a href="T_GSF_Configuration_IPersistSettings">IPersistSettings</a>, <a href="T_GSF_ServiceModel_IPolicyRetriever">IPolicyRetriever</a>
+```
+
+**VB**<br />
+``` VB
+Public Class SelfHostingService
+	Inherits <a href="T_GSF_Adapters_Adapter">Adapter</a>
+	Implements <a href="T_GSF_ServiceModel_ISelfHostingService">ISelfHostingService</a>, <a href="T_GSF_Adapters_IAdapter">IAdapter</a>, <a href="T_GSF_ISupportLifecycle">ISupportLifecycle</a>, <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a>, 
+	<a href="T_GSF_IProvideStatus">IProvideStatus</a>, <a href="T_GSF_Configuration_IPersistSettings">IPersistSettings</a>, <a href="T_GSF_ServiceModel_IPolicyRetriever">IPolicyRetriever</a>
+```
+
+**C++**<br />
+``` C++
+public ref class SelfHostingService : public <a href="T_GSF_Adapters_Adapter">Adapter</a>, 
+	<a href="T_GSF_ServiceModel_ISelfHostingService">ISelfHostingService</a>, <a href="T_GSF_Adapters_IAdapter">IAdapter</a>, <a href="T_GSF_ISupportLifecycle">ISupportLifecycle</a>, <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a>, <a href="T_GSF_IProvideStatus">IProvideStatus</a>, 
+	<a href="T_GSF_Configuration_IPersistSettings">IPersistSettings</a>, <a href="T_GSF_ServiceModel_IPolicyRetriever">IPolicyRetriever</a>
+```
+
+**F#**<br />
+``` F#
+type SelfHostingService =  
+    class
+        inherit <a href="T_GSF_Adapters_Adapter">Adapter</a>
+        interface <a href="T_GSF_ServiceModel_ISelfHostingService">ISelfHostingService</a>
+        interface <a href="T_GSF_Adapters_IAdapter">IAdapter</a>
+        interface <a href="T_GSF_ISupportLifecycle">ISupportLifecycle</a>
+        interface <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a>
+        interface <a href="T_GSF_IProvideStatus">IProvideStatus</a>
+        interface <a href="T_GSF_Configuration_IPersistSettings">IPersistSettings</a>
+        interface <a href="T_GSF_ServiceModel_IPolicyRetriever">IPolicyRetriever</a>
+    end
+```
+
+**JavaScript**<br />
+``` JavaScript
+GSF.ServiceModel.SelfHostingService = function();
+
+Type.createClass(
+	'GSF.ServiceModel.SelfHostingService',
+	<a href="T_GSF_Adapters_Adapter">GSF.Adapters.Adapter</a>,
+	<a href="T_GSF_ServiceModel_ISelfHostingService">GSF.ServiceModel.ISelfHostingService</a>,
+	<a href="T_GSF_Adapters_IAdapter">GSF.Adapters.IAdapter</a>,
+	<a href="T_GSF_ISupportLifecycle">GSF.ISupportLifecycle</a>,
+	<a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a>,
+	<a href="T_GSF_IProvideStatus">GSF.IProvideStatus</a>,
+	<a href="T_GSF_Configuration_IPersistSettings">GSF.Configuration.IPersistSettings</a>,
+	<a href="T_GSF_ServiceModel_IPolicyRetriever">GSF.ServiceModel.IPolicyRetriever</a>);
+```
+
+The SelfHostingService type exposes the following members.
+
+
+## Constructors
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService__ctor">SelfHostingService</a></td><td>
+Initializes a new instance of the web service.</td></tr></table>&nbsp;
+<a href="#selfhostingservice-class">Back to Top</a>
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_AllowCrossDomainAccess">AllowCrossDomainAccess</a></td><td>
+Gets or sets flag that indicates if web services will enable cross-domain access for Silverlight and Flash applications.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_AllowedDomainList">AllowedDomainList</a></td><td>
+Gets or sets comma separated list of allowed domains when <a href="P_GSF_ServiceModel_SelfHostingService_AllowCrossDomainAccess">AllowCrossDomainAccess</a> is `true`. Use * for domain wildcards, e.g., *.consoto.com.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_AutomaticFormatSelectionEnabled">AutomaticFormatSelectionEnabled</a></td><td>
+Gets or sets a value that determines if automatic format selection is enabled for Web HTTP bindings.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_ContractInterface">ContractInterface</a></td><td>
+Gets or sets the <a href="http://msdn2.microsoft.com/en-us/library/72cf9k85" target="_blank">FullName</a> of the contract interface implemented by the web service.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_DefaultOutgoingRequestFormat">DefaultOutgoingRequestFormat</a></td><td>
+Gets and sets the default outgoing request format for Web HTTP bindings.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_DefaultOutgoingResponseFormat">DefaultOutgoingResponseFormat</a></td><td>
+Gets and sets the default outgoing response format for Web HTTP bindings.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Adapters_Adapter_Domain">Domain</a></td><td>
+Gets the <a href="http://msdn2.microsoft.com/en-us/library/w124b5fa" target="_blank">AppDomain</a> in which the <a href="T_GSF_Adapters_Adapter">Adapter</a> is executing.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_Enabled">Enabled</a></td><td>
+Gets or sets a boolean value that indicates whether the web service is currently enabled.
+ (Overrides <a href="P_GSF_Adapters_Adapter_Enabled">Adapter.Enabled</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_Endpoints">Endpoints</a></td><td>
+Gets or sets a semicolon delimited list of URIs where the web service can be accessed.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_FaultExceptionEnabled">FaultExceptionEnabled</a></td><td>
+Gets or sets the flag that specifies whether a FaultException is generated when an internal server error(HTTP status code: 500) occurs for Web HTTP bindings.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Adapters_Adapter_HostFile">HostFile</a></td><td>
+Gets or sets the path to the file where the <a href="T_GSF_Adapters_Adapter">Adapter</a> is housed.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Adapters_Adapter_IsDisposed">IsDisposed</a></td><td>
+Gets a flag that indicates whether the object has been disposed.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_JsonFaultHandlingEnabled">JsonFaultHandlingEnabled</a></td><td>
+Gets or sets a value that determines if JSON formatted fault messages should be returned during exceptions.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Adapters_Adapter_MemoryUsage">MemoryUsage</a></td><td>
+Gets the memory utilization of the <a href="T_GSF_Adapters_Adapter">Adapter</a> in bytes if executing in a separate <a href="http://msdn2.microsoft.com/en-us/library/w124b5fa" target="_blank">AppDomain</a>, otherwise <a href="http://msdn2.microsoft.com/en-us/library/c8481tka" target="_blank">NaN</a>.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Adapters_Adapter_Name">Name</a></td><td>
+Gets the unique identifier of the <a href="T_GSF_Adapters_Adapter">Adapter</a>.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Adapters_Adapter_PersistSettings">PersistSettings</a></td><td>
+Gets or sets a boolean value that indicates whether <a href="T_GSF_Adapters_Adapter">Adapter</a> settings are to be saved to the config file.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Adapters_Adapter_ProcessorUsage">ProcessorUsage</a></td><td>
+Gets the % processor utilization of the <a href="T_GSF_Adapters_Adapter">Adapter</a> if executing in a separate <a href="http://msdn2.microsoft.com/en-us/library/w124b5fa" target="_blank">AppDomain</a> otherwise <a href="http://msdn2.microsoft.com/en-us/library/c8481tka" target="_blank">NaN</a>.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_PublishMetadata">PublishMetadata</a></td><td>
+Gets or sets a boolean value that indicates whether web service metadata is to made available at all web service <a href="P_GSF_ServiceModel_SelfHostingService_Endpoints">Endpoints</a>.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_SecurityPolicy">SecurityPolicy</a></td><td>
+Gets or sets the <a href="http://msdn2.microsoft.com/en-us/library/72cf9k85" target="_blank">FullName</a> of <a href="http://msdn2.microsoft.com/en-us/library/ms583255" target="_blank">IAuthorizationPolicy</a> to be used for securing all web service <a href="P_GSF_ServiceModel_SelfHostingService_Endpoints">Endpoints</a>.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_ServiceEnabled">ServiceEnabled</a></td><td>
+Gets or sets a boolean value that indicates whether the web service is to be enabled at startup.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_ServiceHost">ServiceHost</a></td><td>
+Gets the <a href="http://msdn2.microsoft.com/en-us/library/bb515827" target="_blank">WebServiceHost</a> hosting the web service.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Adapters_Adapter_SettingsCategory">SettingsCategory</a></td><td>
+Gets or sets the category under which <a href="T_GSF_Adapters_Adapter">Adapter</a> settings are to be saved to the config file if the <a href="P_GSF_Adapters_Adapter_PersistSettings">PersistSettings</a> property is set to true.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_Singleton">Singleton</a></td><td>
+Gets or sets a boolean value that indicates whether the <a href="P_GSF_ServiceModel_SelfHostingService_ServiceHost">ServiceHost</a> will use the current instance of the web service for processing requests or base the web service instance creation on <a href="http://msdn2.microsoft.com/en-us/library/ms586708" target="_blank">InstanceContextMode</a> specified in its <a href="http://msdn2.microsoft.com/en-us/library/ms554644" target="_blank">ServiceBehaviorAttribute</a>.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Adapters_Adapter_Status">Status</a></td><td>
+Gets the descriptive status of the <a href="T_GSF_Adapters_Adapter">Adapter</a>.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_Adapters_Adapter_TypeName">TypeName</a></td><td>
+Gets or sets the text representation of the <a href="T_GSF_Adapters_Adapter">Adapter</a>'s <a href="P_GSF_Adapters_Adapter_TypeName">TypeName</a>.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_GSF_ServiceModel_SelfHostingService_WindowsAuthentication">WindowsAuthentication</a></td><td>
+Gets or sets a boolean value that indicates whether Windows Authentication is to be enabled.</td></tr></table>&nbsp;
+<a href="#selfhostingservice-class">Back to Top</a>
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/2ch65xad" target="_blank">CreateObjRef</a></td><td>
+Creates an object that contains all the relevant information required to generate a proxy used to communicate with a remote object.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">MarshalByRefObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_Adapters_Adapter_Dispose">Dispose()</a></td><td>
+Releases all the resources used by the <a href="T_GSF_Adapters_Adapter">Adapter</a>.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService_Dispose">Dispose(Boolean)</a></td><td>
+Releases the unmanaged resources used by the web service and optionally releases the managed resources.
+ (Overrides <a href="M_GSF_Adapters_Adapter_Dispose_1">Adapter.Dispose(Boolean)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
+Determines whether the specified object is equal to the current object.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Adapters_Adapter_Finalize">Finalize</a></td><td>
+Releases the unmanaged resources before the <a href="T_GSF_Adapters_Adapter">Adapter</a> is reclaimed by <a href="http://msdn2.microsoft.com/en-us/library/a0fwz4wc" target="_blank">GC</a>.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService_GetFlashPolicy">GetFlashPolicy</a></td><td>
+Gets policy stream for Flash applications.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/zdee4b3y" target="_blank">GetHashCode</a></td><td>
+Serves as the default hash function.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/c6y7316f" target="_blank">GetLifetimeService</a></td><td>
+Retrieves the current lifetime service object that controls the lifetime policy for this instance.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">MarshalByRefObject</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService_GetServiceAddress">GetServiceAddress</a></td><td>
+Gets an address where the <a href="P_GSF_ServiceModel_SelfHostingService_ServiceHost">ServiceHost</a> will host the service.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService_GetSilverlightPolicy">GetSilverlightPolicy</a></td><td>
+Gets policy stream for Silverlight applications.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/dfwy45w9" target="_blank">GetType</a></td><td>
+Gets the <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a> of the current instance.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService_GetUnusedPort">GetUnusedPort</a></td><td>
+Get an unused port number.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService_Initialize">Initialize</a></td><td>
+Initializes the web service.
+ (Overrides <a href="M_GSF_Adapters_Adapter_Initialize">Adapter.Initialize()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/zwt5tzck" target="_blank">InitializeLifetimeService</a></td><td>
+Obtains a lifetime service object to control the lifetime policy for this instance.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">MarshalByRefObject</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService_InitializeServiceHost">InitializeServiceHost</a></td><td>
+Initializes the <a href="P_GSF_ServiceModel_SelfHostingService_ServiceHost">ServiceHost</a>.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService_LoadSettings">LoadSettings</a></td><td>
+Loads saved web service settings from the config file if the <a href="P_GSF_Adapters_Adapter_PersistSettings">PersistSettings</a> property is set to true.
+ (Overrides <a href="M_GSF_Adapters_Adapter_LoadSettings">Adapter.LoadSettings()</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/57ctke0a" target="_blank">MemberwiseClone()</a></td><td>
+Creates a shallow copy of the current <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/ms131262" target="_blank">MemberwiseClone(Boolean)</a></td><td>
+Creates a shallow copy of the current <a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">MarshalByRefObject</a> object.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">MarshalByRefObject</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Adapters_Adapter_OnDisposed">OnDisposed</a></td><td>
+Raises the <a href="E_GSF_Adapters_Adapter_Disposed">Disposed</a> event.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Adapters_Adapter_OnExecutionException">OnExecutionException</a></td><td>
+Raises the <a href="E_GSF_Adapters_Adapter_ExecutionException">ExecutionException</a> event.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService_OnServiceHostCreated">OnServiceHostCreated</a></td><td>
+Raises the <a href="E_GSF_ServiceModel_SelfHostingService_ServiceHostCreated">ServiceHostCreated</a> event.</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService_OnServiceHostStarted">OnServiceHostStarted</a></td><td>
+Raises the <a href="E_GSF_ServiceModel_SelfHostingService_ServiceHostStarted">ServiceHostStarted</a> event.</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService_OnServiceProcessException">OnServiceProcessException</a></td><td>
+Raises the <a href="E_GSF_ServiceModel_SelfHostingService_ServiceProcessException">ServiceProcessException</a> event.</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_GSF_Adapters_Adapter_OnStatusUpdate">OnStatusUpdate</a></td><td>
+Raises the <a href="E_GSF_Adapters_Adapter_StatusUpdate">StatusUpdate</a> event.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_GSF_ServiceModel_SelfHostingService_SaveSettings">SaveSettings</a></td><td>
+Saves web service settings to the config file if the <a href="P_GSF_Adapters_Adapter_PersistSettings">PersistSettings</a> property is set to true.
+ (Overrides <a href="M_GSF_Adapters_Adapter_SaveSettings">Adapter.SaveSettings()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td>
+Returns a string that represents the current object.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table>&nbsp;
+<a href="#selfhostingservice-class">Back to Top</a>
+
+## Events
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_GSF_Adapters_Adapter_Disposed">Disposed</a></td><td>
+Occurs when <a href="T_GSF_Adapters_Adapter">Adapter</a> is disposed.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_GSF_Adapters_Adapter_ExecutionException">ExecutionException</a></td><td>
+Occurs when the <a href="T_GSF_Adapters_IAdapter">IAdapter</a> encounters an <a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">Exception</a> during execution.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_GSF_ServiceModel_SelfHostingService_ServiceHostCreated">ServiceHostCreated</a></td><td>
+Occurs when the <a href="P_GSF_ServiceModel_SelfHostingService_ServiceHost">ServiceHost</a> has been created with the specified <a href="P_GSF_ServiceModel_SelfHostingService_Endpoints">Endpoints</a>.</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_GSF_ServiceModel_SelfHostingService_ServiceHostStarted">ServiceHostStarted</a></td><td>
+Occurs when the <a href="P_GSF_ServiceModel_SelfHostingService_ServiceHost">ServiceHost</a> has can process requests via all of its endpoints.</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_GSF_ServiceModel_SelfHostingService_ServiceProcessException">ServiceProcessException</a></td><td>
+Occurs when an <a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">Exception</a> is encountered when processing a request.</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_GSF_Adapters_Adapter_StatusUpdate">StatusUpdate</a></td><td>
+Occurs when the <a href="T_GSF_Adapters_Adapter">Adapter</a> wants to provide a status update.
+ (Inherited from <a href="T_GSF_Adapters_Adapter">Adapter</a>.)</td></tr></table>&nbsp;
+<a href="#selfhostingservice-class">Back to Top</a>
+
+## Extension Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_GSF_EnumExtensions_GetEnumValueOrDefault">GetEnumValueOrDefault(Type, Object)</a></td><td>Overloaded.  
+Gets the enumeration constant for value, if defined in the enumeration, or a default value.
+ (Defined by <a href="T_GSF_EnumExtensions">EnumExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_GSF_EnumExtensions_GetEnumValueOrDefault__1">GetEnumValueOrDefault(T)(Object)</a></td><td>Overloaded.  
+Gets the enumeration constant for this value, if defined in the enumeration, or a default value.
+ (Defined by <a href="T_GSF_EnumExtensions">EnumExtensions</a>.)</td></tr></table>&nbsp;
+<a href="#selfhostingservice-class">Back to Top</a>
+
+## Examples
+This example shows how to create a WCF service derived from SelfHostingService that is capable of hosting itself: 
+```
+using System.ServiceModel;
+using System.ServiceModel.Web;
+using GSF.ServiceModel;
+
+namespace Services
+{
+    [ServiceContract()]
+    public interface IService : ISelfHostingService
+    {
+        [OperationContract(), WebGet(UriTemplate = "/hello/{name}")]
+        string Hello(string name);
+    }
+
+    public class Service : SelfHostingService, IService
+    {
+        public string Hello(string name)
+        {
+            return string.Format("Hello {0}!", name);
+        }
+    }
+}
+```
+ This example shows how to activate a WCF service derived from SelfHostingService that is capable of hosting itself: 
+```
+using System;
+using System.ServiceModel;
+using System.ServiceModel.Description;
+using System.ServiceModel.Web;
+using Services;
+using GSF.ServiceModel;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // Initialize web service.
+        Service service = new Service();
+        service.PublishMetadata = true;
+        service.Endpoints = "http.soap11://localhost:4500/soap; http.rest://localhost:4500/rest";
+        service.Initialize();
+
+        // Show web service status.
+        if (service.ServiceHost.State == CommunicationState.Opened)
+        {
+            Console.WriteLine("\r\n{0} is running:", service.GetType().Name);
+            foreach (ServiceEndpoint endpoint in service.ServiceHost.Description.Endpoints)
+            {
+                Console.WriteLine("- {0} ({1})", endpoint.Address, endpoint.Binding.GetType().Name);
+            }
+            Console.Write("\r\nPress Enter key to stop...");
+        }
+        else
+        {
+            Console.WriteLine("\r\n{0} could not be started", service.GetType().Name);
+        }
+
+        // Shutdown.
+        Console.ReadLine();
+        service.Dispose();
+    }
+}
+```
+ This example shows how to host a WCF service derived from SelfHostingService inside ASP.NET: 
+```
+<?xml version="1.0"?>
+<configuration>
+  <system.serviceModel>
+    <services>
+      <service name="Services.Service">
+        <endpoint address="soap" contract="Services.IService" binding="basicHttpBinding"/>
+        <endpoint address="rest" contract="Services.IService" binding="webHttpBinding" behaviorConfiguration="restBehavior"/>
+      </service>
+    </services>
+    <behaviors>
+      <serviceBehaviors>
+        <behavior>
+          <serviceMetadata httpGetEnabled="true"/>
+        </behavior>
+      </serviceBehaviors>
+      <endpointBehaviors>
+        <behavior name="restBehavior">
+          <webHttp helpEnabled="true"/>
+        </behavior>
+      </endpointBehaviors>
+    </behaviors>
+    <serviceHostingEnvironment multipleSiteBindingsEnabled="true">
+      <serviceActivations>
+        <add relativeAddress="Service.svc" service="Services.Service, Services"/>
+      </serviceActivations>
+    </serviceHostingEnvironment>
+  </system.serviceModel>
+</configuration>
+```
+
+
+## See Also
+
+
+#### Reference
+<a href="N_GSF_ServiceModel">GSF.ServiceModel Namespace</a><br />

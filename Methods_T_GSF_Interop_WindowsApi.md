@@ -1,0 +1,53 @@
+# WindowsApi Methods
+ 
+
+The <a href="T_GSF_Interop_WindowsApi">WindowsApi</a> type exposes the following members.
+
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_AdjustTokenPrivileges">AdjustTokenPrivileges</a></td><td>
+Win32 AdjustTokenPrivileges function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_ChangeServiceConfig2">ChangeServiceConfig2(IntPtr, Int32, WindowsApi.SERVICE_DESCRIPTION)</a></td><td>
+Win32 ChangeServiceConfig2 function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_ChangeServiceConfig2_1">ChangeServiceConfig2(IntPtr, Int32, WindowsApi.SERVICE_FAILURE_ACTIONS_FLAG)</a></td><td>
+Win32 ChangeServiceConfig2 function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_ChangeServiceConfig2_2">ChangeServiceConfig2(IntPtr, Int32, IntPtr)</a></td><td>
+Win32 ChangeServiceConfig2 function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_CloseHandle">CloseHandle</a></td><td>
+Win32 CloseHandle function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_CloseServiceHandle">CloseServiceHandle</a></td><td>
+Win32 CloseServiceHandle function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_CreateProcessWithTokenW">CreateProcessWithTokenW</a></td><td>
+Win32 CreateProcessWithTokenW function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_CryptFindOIDInfo">CryptFindOIDInfo</a></td><td>
+Win32 CryptFindOIDInfo function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_CryptRegisterOIDInfo">CryptRegisterOIDInfo</a></td><td>
+Win32 CryptRegisterOIDInfo function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_CryptUnregisterOIDInfo">CryptUnregisterOIDInfo</a></td><td>
+Win32 CryptUnregisterOIDInfo function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_DuplicateToken">DuplicateToken</a></td><td>
+Win32 DuplicateToken function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_DuplicateTokenEx">DuplicateTokenEx(IntPtr, UInt32, WindowsApi.SECURITY_ATTRIBUTES, WindowsApi.SECURITY_IMPERSONATION_LEVEL, WindowsApi.TOKEN_TYPE, IntPtr)</a></td><td>
+Win32 DuplicateTokenEx function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_DuplicateTokenEx_1">DuplicateTokenEx(IntPtr, UInt32, IntPtr, WindowsApi.SECURITY_IMPERSONATION_LEVEL, WindowsApi.TOKEN_TYPE, IntPtr)</a></td><td>
+Win32 DuplicateTokenEx function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_FlushFileBuffers">FlushFileBuffers</a></td><td>
+Flushes the buffers of a specified file and causes all buffered data to be written to a file.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_FormatMessage">FormatMessage</a></td><td>
+Win32 FormatMessage function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_FreeSid">FreeSid</a></td><td>
+Win32 FreeSid function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_GetCurrentProcess">GetCurrentProcess</a></td><td>
+Win32 GetCurrentProcess function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_GetErrorMessage">GetErrorMessage</a></td><td>
+Formats and returns a .NET string containing the Windows API level error message corresponding to the specified error code.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_GetLastError">GetLastError</a></td><td>
+Win32 GetLastError function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_GetLastErrorMessage">GetLastErrorMessage</a></td><td>
+Formats and returns a .NET string containing the Windows API level error message from the last Win32 call.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_GetShellWindow">GetShellWindow</a></td><td>
+Win32 GetShellWindow function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_GetTokenInformation">GetTokenInformation(IntPtr, WindowsApi.TOKEN_INFORMATION_CLASS, WindowsApi.TOKEN_ELEVATION_TYPE, UInt32, UInt32)</a></td><td>
+Win32 GetTokenInformation function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_GetTokenInformation_1">GetTokenInformation(IntPtr, WindowsApi.TOKEN_INFORMATION_CLASS, UInt32, UInt32, UInt32)</a></td><td>
+Win32 GetTokenInformation function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_GetWindowThreadProcessId">GetWindowThreadProcessId</a></td><td>
+Win32 GetWindowThreadProcessId function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_GlobalMemoryStatusEx">GlobalMemoryStatusEx</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_InitiateSystemShutdownEx">InitiateSystemShutdownEx</a></td><td>
+Win32 InitiateSystemShutdownEx function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_IsWow64Process">IsWow64Process</a></td><td>
+Win32 IsWow64Process function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_LockServiceDatabase">LockServiceDatabase</a></td><td>
+Win32 LockServiceDatabase function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_LogonUser">LogonUser</a></td><td>
+Win32 LogonUser function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_LookupAccountName">LookupAccountName</a></td><td>
+Win32 LookupAccountName function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_LookupPrivilegeValue">LookupPrivilegeValue</a></td><td>
+Win32 LookupPrivilegeValue function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_LsaAddAccountRights">LsaAddAccountRights</a></td><td>
+Win32 LsaAddAccountRights function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_LsaClose">LsaClose</a></td><td>
+Win32 LsaClose function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_LsaOpenPolicy">LsaOpenPolicy</a></td><td>
+Win32 LsaOpenPolicy function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_OpenProcess">OpenProcess</a></td><td>
+Win32 OpenProcess function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_OpenProcessToken">OpenProcessToken</a></td><td>
+Win32 OpenProcessToken function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_OpenSCManager">OpenSCManager</a></td><td>
+Win32 OpenSCManager function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_OpenService">OpenService</a></td><td>
+Win32 OpenService function.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Interop_WindowsApi_UnlockServiceDatabase">UnlockServiceDatabase</a></td><td>
+Win32 UnlockServiceDatabase function.</td></tr></table>&nbsp;
+<a href="#windowsapi-methods">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Interop_WindowsApi">WindowsApi Class</a><br /><a href="N_GSF_Interop">GSF.Interop Namespace</a><br />

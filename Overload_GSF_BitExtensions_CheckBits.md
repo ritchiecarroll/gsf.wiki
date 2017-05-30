@@ -1,0 +1,53 @@
+# BitExtensions.CheckBits Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_8">CheckBits(Byte, Bits)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_10">CheckBits(Byte, Byte)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_12">CheckBits(Int16, Bits)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_14">CheckBits(Int16, Int16)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_16">CheckBits(Int32, Bits)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_18">CheckBits(Int32, Int32)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_20">CheckBits(Int64, Bits)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_22">CheckBits(Int64, Int64)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_24">CheckBits(SByte, Bits)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_26">CheckBits(SByte, SByte)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_28">CheckBits(UInt16, Bits)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_30">CheckBits(UInt16, UInt16)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_32">CheckBits(UInt32, Bits)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_34">CheckBits(UInt32, UInt32)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_36">CheckBits(UInt64, Bits)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_38">CheckBits(UInt64, UInt64)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits">CheckBits(Int24, Bits)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_2">CheckBits(Int24, Int24)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_4">CheckBits(UInt24, Bits)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_6">CheckBits(UInt24, UInt24)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_9">CheckBits(Byte, Bits, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_11">CheckBits(Byte, Byte, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_13">CheckBits(Int16, Bits, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_15">CheckBits(Int16, Int16, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_17">CheckBits(Int32, Bits, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_19">CheckBits(Int32, Int32, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_21">CheckBits(Int64, Bits, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_23">CheckBits(Int64, Int64, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_25">CheckBits(SByte, Bits, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_27">CheckBits(SByte, SByte, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_29">CheckBits(UInt16, Bits, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_31">CheckBits(UInt16, UInt16, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_33">CheckBits(UInt32, Bits, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_35">CheckBits(UInt32, UInt32, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_37">CheckBits(UInt64, Bits, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_39">CheckBits(UInt64, UInt64, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_1">CheckBits(Int24, Bits, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_3">CheckBits(Int24, Int24, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_5">CheckBits(UInt24, Bits, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_BitExtensions_CheckBits_7">CheckBits(UInt24, UInt24, Boolean)</a></td><td>
+Determines if specified *bits* are set.</td></tr></table>&nbsp;
+<a href="#bitextensions.checkbits-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_BitExtensions">BitExtensions Class</a><br /><a href="N_GSF">GSF Namespace</a><br />

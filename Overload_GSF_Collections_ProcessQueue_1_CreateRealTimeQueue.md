@@ -1,0 +1,21 @@
+# ProcessQueue(*T*).CreateRealTimeQueue Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Collections_ProcessQueue_1_CreateRealTimeQueue">CreateRealTimeQueue(ProcessQueue(T).ProcessItemFunctionSignature)</a></td><td>
+Creates a new real-time <a href="T_GSF_Collections_ProcessQueue_1">ProcessQueue(T)</a> with the default settings: ProcessTimeout = Infinite, RequeueOnTimeout = False, RequeueOnException = False.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Collections_ProcessQueue_1_CreateRealTimeQueue_4">CreateRealTimeQueue(ProcessQueue(T).ProcessItemsFunctionSignature)</a></td><td>
+Creates a new real-time, bulk item <a href="T_GSF_Collections_ProcessQueue_1">ProcessQueue(T)</a> with the default settings: ProcessTimeout = Infinite, RequeueOnTimeout = False, RequeueOnException = False.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Collections_ProcessQueue_1_CreateRealTimeQueue_1">CreateRealTimeQueue(ProcessQueue(T).ProcessItemFunctionSignature, ProcessQueue(T).CanProcessItemFunctionSignature)</a></td><td>
+Creates a new real-time <a href="T_GSF_Collections_ProcessQueue_1">ProcessQueue(T)</a> with the default settings: ProcessTimeout = Infinite, RequeueOnTimeout = False, RequeueOnException = False.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Collections_ProcessQueue_1_CreateRealTimeQueue_5">CreateRealTimeQueue(ProcessQueue(T).ProcessItemsFunctionSignature, ProcessQueue(T).CanProcessItemFunctionSignature)</a></td><td>
+Creates a new real-time, bulk item <a href="T_GSF_Collections_ProcessQueue_1">ProcessQueue(T)</a> with the default settings: ProcessTimeout = Infinite, RequeueOnTimeout = False, RequeueOnException = False.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Collections_ProcessQueue_1_CreateRealTimeQueue_3">CreateRealTimeQueue(ProcessQueue(T).ProcessItemFunctionSignature, Int32, Boolean, Boolean)</a></td><td>
+Creates a new real-time <a href="T_GSF_Collections_ProcessQueue_1">ProcessQueue(T)</a> using specified settings.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Collections_ProcessQueue_1_CreateRealTimeQueue_7">CreateRealTimeQueue(ProcessQueue(T).ProcessItemsFunctionSignature, Int32, Boolean, Boolean)</a></td><td>
+Creates a new real-time, bulk item <a href="T_GSF_Collections_ProcessQueue_1">ProcessQueue(T)</a> using specified settings.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Collections_ProcessQueue_1_CreateRealTimeQueue_2">CreateRealTimeQueue(ProcessQueue(T).ProcessItemFunctionSignature, ProcessQueue(T).CanProcessItemFunctionSignature, Int32, Boolean, Boolean)</a></td><td>
+Creates a new real-time <a href="T_GSF_Collections_ProcessQueue_1">ProcessQueue(T)</a> using specified settings.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_GSF_Collections_ProcessQueue_1_CreateRealTimeQueue_6">CreateRealTimeQueue(ProcessQueue(T).ProcessItemsFunctionSignature, ProcessQueue(T).CanProcessItemFunctionSignature, Int32, Boolean, Boolean)</a></td><td>
+Creates a new real-time, bulk item <a href="T_GSF_Collections_ProcessQueue_1">ProcessQueue(T)</a> using specified settings.</td></tr></table>&nbsp;
+<a href="#processqueue(*t*).createrealtimequeue-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_Collections_ProcessQueue_1">ProcessQueue(T) Class</a><br /><a href="N_GSF_Collections">GSF.Collections Namespace</a><br />

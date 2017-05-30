@@ -1,0 +1,50 @@
+# IInputAdapter.RequestedOutputMeasurementKeys Property 
+ 
+
+Gets or sets output measurement keys that are requested by other adapters based on what adapter says it can provide.
+
+**Namespace:**&nbsp;<a href="N_GSF_TimeSeries_Adapters">GSF.TimeSeries.Adapters</a><br />**Assembly:**&nbsp;GSF.TimeSeries (in GSF.TimeSeries.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+<a href="T_GSF_TimeSeries_MeasurementKey">MeasurementKey</a>[] RequestedOutputMeasurementKeys { get; set; }
+```
+
+**VB**<br />
+``` VB
+Property RequestedOutputMeasurementKeys As <a href="T_GSF_TimeSeries_MeasurementKey">MeasurementKey</a>()
+	Get
+	Set
+```
+
+**C++**<br />
+``` C++
+property array<<a href="T_GSF_TimeSeries_MeasurementKey">MeasurementKey</a>^>^ RequestedOutputMeasurementKeys {
+	array<<a href="T_GSF_TimeSeries_MeasurementKey">MeasurementKey</a>^>^ get ();
+	void set (array<<a href="T_GSF_TimeSeries_MeasurementKey">MeasurementKey</a>^>^ value);
+}
+```
+
+**F#**<br />
+``` F#
+abstract RequestedOutputMeasurementKeys : <a href="T_GSF_TimeSeries_MeasurementKey">MeasurementKey</a>[] with get, set
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+function get_RequestedOutputMeasurementKeys();
+function set_RequestedOutputMeasurementKeys(value);
+```
+
+
+#### Property Value
+Type: <a href="T_GSF_TimeSeries_MeasurementKey">MeasurementKey</a>[]
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_TimeSeries_Adapters_IInputAdapter">IInputAdapter Interface</a><br /><a href="N_GSF_TimeSeries_Adapters">GSF.TimeSeries.Adapters Namespace</a><br />

@@ -1,0 +1,65 @@
+# BitExtensions.SetBits Method (Int24, Int24)
+ 
+
+Returns value with specified *bits* set.
+
+**Namespace:**&nbsp;<a href="N_GSF">GSF</a><br />**Assembly:**&nbsp;GSF.Core (in GSF.Core.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static <a href="T_GSF_Int24">Int24</a> SetBits(
+	this <a href="T_GSF_Int24">Int24</a> source,
+	<a href="T_GSF_Int24">Int24</a> bits
+)
+```
+
+**VB**<br />
+``` VB
+<<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>>
+Public Shared Function SetBits ( 
+	source As <a href="T_GSF_Int24">Int24</a>,
+	bits As <a href="T_GSF_Int24">Int24</a>
+) As <a href="T_GSF_Int24">Int24</a>
+```
+
+**C++**<br />
+``` C++
+public:
+[<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>]
+static <a href="T_GSF_Int24">Int24</a> SetBits(
+	<a href="T_GSF_Int24">Int24</a> source, 
+	<a href="T_GSF_Int24">Int24</a> bits
+)
+```
+
+**F#**<br />
+``` F#
+[<<a href="http://msdn2.microsoft.com/en-us/library/bb504090" target="_blank">ExtensionAttribute</a>>]
+static member SetBits : 
+        source : <a href="T_GSF_Int24">Int24</a> * 
+        bits : <a href="T_GSF_Int24">Int24</a> -> <a href="T_GSF_Int24">Int24</a> 
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+GSF.BitExtensions.SetBits = function(source, bits);
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>source</dt><dd>Type: <a href="T_GSF_Int24">GSF.Int24</a><br />Value source.</dd><dt>bits</dt><dd>Type: <a href="T_GSF_Int24">GSF.Int24</a><br />Bit-mask of the bits to set.</dd></dl>
+
+#### Return Value
+Type: <a href="T_GSF_Int24">Int24</a><br /><a href="T_GSF_Int24">Int24</a> value with specified *bits* set.
+
+#### Usage Note
+In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="T_GSF_Int24">Int24</a>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_BitExtensions">BitExtensions Class</a><br /><a href="Overload_GSF_BitExtensions_SetBits">SetBits Overload</a><br /><a href="N_GSF">GSF Namespace</a><br />

@@ -1,0 +1,58 @@
+# DataCellCollection.Item Property 
+ 
+
+Gets or sets <a href="T_GSF_PhasorProtocols_FNET_DataCell">DataCell</a> at specified *index*.
+
+**Namespace:**&nbsp;<a href="N_GSF_PhasorProtocols_FNET">GSF.PhasorProtocols.FNET</a><br />**Assembly:**&nbsp;GSF.PhasorProtocols (in GSF.PhasorProtocols.dll) Version: 2.2.58-beta
+
+## Syntax
+
+**C#**<br />
+``` C#
+public <a href="T_GSF_PhasorProtocols_FNET_DataCell">DataCell</a> this[
+	<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">int</a> index
+] { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Default Property Item ( 
+	index As <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Integer</a>
+) As <a href="T_GSF_PhasorProtocols_FNET_DataCell">DataCell</a>
+	Get
+	Set
+```
+
+**C++**<br />
+``` C++
+public:
+property <a href="T_GSF_PhasorProtocols_FNET_DataCell">DataCell</a>^ default[<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">int</a> index] {
+	<a href="T_GSF_PhasorProtocols_FNET_DataCell">DataCell</a>^ get (<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">int</a> index);
+	void set (<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">int</a> index, <a href="T_GSF_PhasorProtocols_FNET_DataCell">DataCell</a>^ value);
+}
+```
+
+**F#**<br />
+``` F#
+member Item : <a href="T_GSF_PhasorProtocols_FNET_DataCell">DataCell</a> with get, set
+
+```
+
+**JavaScript**<br />
+``` JavaScript
+function get_Item(index);
+function set_Item(value);
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Index of value to get or set.</dd></dl>
+
+#### Property Value
+Type: <a href="T_GSF_PhasorProtocols_FNET_DataCell">DataCell</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_GSF_PhasorProtocols_FNET_DataCellCollection">DataCellCollection Class</a><br /><a href="N_GSF_PhasorProtocols_FNET">GSF.PhasorProtocols.FNET Namespace</a><br />
